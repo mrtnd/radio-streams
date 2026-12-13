@@ -155,3 +155,133 @@ stations:
   notes: ''
   status: working
   last_checked: '2026-12-13'
+- id: fip
+  name: FIP
+  url: https://icecast.radiofrance.fr/fip-hifi.aac
+  codec: AAC
+  bitrate_kbps: 192
+  genre: Eclectic
+  country: France
+  language: French
+  homepage: https://www.radiofrance.fr/fip
+  notes: Public broadcaster (Radio France); commercial-free.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-paradise
+  name: Radio Paradise
+  url: https://stream.radioparadise.com/aac-320
+  codec: AAC
+  bitrate_kbps: 320
+  genre: Eclectic
+  country: United States
+  language: English
+  homepage: https://radioparadise.com
+  notes: Listener-supported and commercial-free; several curated mixes.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: kexp
+  name: KEXP
+  url: https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Indie
+  country: United States
+  language: English
+  homepage: https://kexp.org
+  notes: Listener-supported Seattle station with a strong live-session archive.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: nts
+  name: NTS Radio
+  url: https://streams.radiomast.io/nts1
+  codec: MP3
+  bitrate_kbps: 256
+  genre: Eclectic
+  country: United Kingdom
+  language: English
+  homepage: https://www.nts.live
+  notes: London-based; a second channel is available at streams.radiomast.io/nts2.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: somafm-groove-salad
+  name: SomaFM Groove Salad
+  url: https://ice2.somafm.com/groovesalad-128-mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Ambient/Chill
+  country: United States
+  language: English
+  homepage: https://somafm.com/groovesalad/
+  notes: Listener-supported; SomaFM runs many other genre channels.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-swiss-jazz
+  name: Radio Swiss Jazz
+  url: https://stream.srg-ssr.ch/m/rsj/mp3_128
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Jazz
+  country: Switzerland
+  language: German, French, Italian
+  homepage: https://www.radioswissjazz.ch
+  notes: Public broadcaster; commercial-free jazz.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: fluxfm
+  name: FluxFM
+  url: https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Indie
+  country: Germany
+  language: German
+  homepage: https://www.fluxfm.de
+  notes: Berlin independent station; ad-supported.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: wfmu
+  name: WFMU
+  url: https://stream0.wfmu.org/freeform-128k
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Freeform
+  country: United States
+  language: English
+  homepage: https://wfmu.org
+  notes: Freeform, listener-supported station known for experimental programming.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: the-current
+  name: The Current
+  url: https://current.stream.publicradio.org/current.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Indie/Rock
+  country: United States
+  language: English
+  homepage: https://www.thecurrent.org
+  notes: Minnesota Public Radio's music station.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'
+- id: venice-classic-radio
+  name: Venice Classic Radio
+  url: https://uk2.streamingpulse.com/ssl/vcr1
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Classical
+  country: Italy
+  language: Italian
+  homepage: https://www.veniceclassicradio.eu
+  notes: Classical repertoire with minimal interruption.
+  featured: true
+  status: working
+  last_checked: '2026-12-13'

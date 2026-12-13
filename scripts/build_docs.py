@@ -82,6 +82,8 @@ def validate_stations(stations: list[dict]) -> list[str]:
             errors.append(f"{label}: url must use https://")
         if station.get("status") not in STATUS_MARKERS:
             errors.append(f"{label}: status must be one of {', '.join(STATUS_MARKERS)}")
+        if "featured" in station and not isinstance(station["featured"], bool):
+            errors.append(f"{label}: featured must be true or false")
         bitrate = station.get("bitrate_kbps")
         if not isinstance(bitrate, int) or bitrate <= 0:
             errors.append(f"{label}: bitrate_kbps must be a positive integer")
@@ -97,11 +99,14 @@ def escape_cell(value: object) -> str:
 def render_station_row(station: dict) -> str:
     homepage = station.get("homepage")
     name = escape_cell(station["name"])
+    if station.get("featured"):
+        name = f"⭐ {name}"
     station_cell = f"[{name}]({homepage})" if homepage else name
     notes = escape_cell(station["notes"]) if station.get("notes") else "—"
     status = STATUS_MARKERS[station["status"]]
     return (
-        f"| {station_cell} | {escape_cell(station['genre'])} "
+        f"| {station_cell} | {escape_cell(station['country'])} "
+        f"| {escape_cell(station['genre'])} "
         f"| {escape_cell(station['codec'])} | {station['bitrate_kbps']} kbps "
         f"| {status} | `{station['url']}` | {notes} |"
     )
@@ -121,13 +126,22 @@ def render_verification_line(stations: list[dict]) -> str:
     return f"> Last verified **{checked[-1]}**. All {total} streams reachable."
 
 
+def station_sort_key(station: dict) -> tuple:
+    """Featured picks first, then grouped by country, then station name."""
+    return (
+        not station.get("featured", False),
+        str(station["country"]).casefold(),
+        str(station["name"]).casefold(),
+    )
+
+
 def render_stations_section(stations: list[dict]) -> str:
-    ordered = sorted(stations, key=lambda s: str(s["name"]).casefold())
+    ordered = sorted(stations, key=station_sort_key)
     lines = [
         render_verification_line(stations),
         "",
-        "| Station | Genre | Codec | Bitrate | Status | Stream URL | Notes |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     lines.extend(render_station_row(station) for station in ordered)
     return "\n".join(lines) + "\n"
@@ -145,10 +159,14 @@ def replace_generated_section(readme: str, section: str) -> str:
     return f"{before}\n\n{section}\n{after}"
 
 
-def render_playlist(stations: list[dict], min_bitrate: int) -> str:
+def render_playlist(
+    stations: list[dict], min_bitrate: int = 0, featured_only: bool = False
+) -> str:
     lines = ["#EXTM3U"]
-    for station in sorted(stations, key=lambda s: str(s["name"]).casefold()):
+    for station in sorted(stations, key=station_sort_key):
         if station["bitrate_kbps"] < min_bitrate or station["status"] == "dead":
+            continue
+        if featured_only and not station.get("featured"):
             continue
         title = f"{station['name']} ({station['codec']}, {station['bitrate_kbps']} kbps)"
         lines.append(
@@ -165,10 +183,11 @@ def collect_outputs(stations: list[dict]) -> dict[Path, str]:
     section = render_stations_section(stations)
     return {
         README_FILE: replace_generated_section(readme, section),
-        PLAYLIST_DIR / "all.m3u": render_playlist(stations, min_bitrate=0),
+        PLAYLIST_DIR / "all.m3u": render_playlist(stations),
         PLAYLIST_DIR / "high-quality.m3u": render_playlist(
             stations, min_bitrate=MIN_QUALITY_KBPS
         ),
+        PLAYLIST_DIR / "featured.m3u": render_playlist(stations, featured_only=True),
     }
 
 

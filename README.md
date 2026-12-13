@@ -1,34 +1,45 @@
-# Bulgarian radio streams
+# Radio streams
 
-Small, verified collection of **direct** stream URLs for Bulgarian radio
-stations. Every entry is checked automatically each week, so the list stays
-usable instead of rotting into dead links.
+Curated collection of **direct** stream URLs for music radio stations from
+around the world. Every entry is checked automatically each week, so the list
+stays usable instead of rotting into dead links.
 
 - Copy a URL straight into a player — no player pages, ads, or JavaScript.
-- Quality metadata (codec, bitrate, genre) is listed per station.
+- Quality metadata (country, genre, codec, bitrate) is listed per station.
+- ⭐ marks editor's picks — a good starting point if you are new.
 - No expiring tokens, no geo-playlist wrappers, HTTPS wherever available.
 
 ## Stations
 
 <!-- BEGIN GENERATED: stations -->
 
-> Last verified **2026-12-13**. All 13 streams reachable.
+> Last verified **2026-12-13**. All 23 streams reachable.
 
-| Station | Genre | Codec | Bitrate | Status | Stream URL | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Avtoradio](https://avtoradio.bg) | Top 40 | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
-| [Energy 90s](https://radioenergy.bg) | Pop | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps); the only sub-128 kbps stream here. |
-| [Magic FM](https://magic.bg) | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicfm` | — |
-| [Magic Party](https://novaradiogroup.bg) | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
-| [Radio 1](https://radio1.bg) | Classic Hits | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
-| [Radio 1 Rock](https://radio1rock.bg) | Rock | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
-| [Radio City](https://city.bg) | Pop | MP3 | 128 kbps | ✅ | `https://play.global.audio/city128` | — |
-| [Radio Energy](https://radioenergy.bg) | Hot AC | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Formerly branded NRJ. |
-| [Radio Veronika](https://radioveronika.bg) | International | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
-| [Radio Vitosha](https://radiovitosha.com) | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/vitosha` | — |
-| [The Voice](https://thevoice.bg) | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/thevoice` | — |
-| [Veselina](https://radioveselina.bg) | Pop-Folk | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselina` | — |
-| [Veselina Folk](https://novaradiogroup.bg) | Folklore | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselinafolk` | No standalone website. |
+| Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [⭐ FIP](https://www.radiofrance.fr/fip) | France | Eclectic | AAC | 192 kbps | ✅ | `https://icecast.radiofrance.fr/fip-hifi.aac` | Public broadcaster (Radio France); commercial-free. |
+| [⭐ FluxFM](https://www.fluxfm.de) | Germany | Indie | MP3 | 128 kbps | ✅ | `https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3` | Berlin independent station; ad-supported. |
+| [⭐ Venice Classic Radio](https://www.veniceclassicradio.eu) | Italy | Classical | MP3 | 128 kbps | ✅ | `https://uk2.streamingpulse.com/ssl/vcr1` | Classical repertoire with minimal interruption. |
+| [⭐ Radio Swiss Jazz](https://www.radioswissjazz.ch) | Switzerland | Jazz | MP3 | 128 kbps | ✅ | `https://stream.srg-ssr.ch/m/rsj/mp3_128` | Public broadcaster; commercial-free jazz. |
+| [⭐ NTS Radio](https://www.nts.live) | United Kingdom | Eclectic | MP3 | 256 kbps | ✅ | `https://streams.radiomast.io/nts1` | London-based; a second channel is available at streams.radiomast.io/nts2. |
+| [⭐ KEXP](https://kexp.org) | United States | Indie | MP3 | 128 kbps | ✅ | `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Listener-supported Seattle station with a strong live-session archive. |
+| [⭐ Radio Paradise](https://radioparadise.com) | United States | Eclectic | AAC | 320 kbps | ✅ | `https://stream.radioparadise.com/aac-320` | Listener-supported and commercial-free; several curated mixes. |
+| [⭐ SomaFM Groove Salad](https://somafm.com/groovesalad/) | United States | Ambient/Chill | MP3 | 128 kbps | ✅ | `https://ice2.somafm.com/groovesalad-128-mp3` | Listener-supported; SomaFM runs many other genre channels. |
+| [⭐ The Current](https://www.thecurrent.org) | United States | Indie/Rock | MP3 | 128 kbps | ✅ | `https://current.stream.publicradio.org/current.mp3` | Minnesota Public Radio's music station. |
+| [⭐ WFMU](https://wfmu.org) | United States | Freeform | MP3 | 128 kbps | ✅ | `https://stream0.wfmu.org/freeform-128k` | Freeform, listener-supported station known for experimental programming. |
+| [Avtoradio](https://avtoradio.bg) | Bulgaria | Top 40 | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
+| [Energy 90s](https://radioenergy.bg) | Bulgaria | Pop | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps); the only sub-128 kbps stream here. |
+| [Magic FM](https://magic.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicfm` | — |
+| [Magic Party](https://novaradiogroup.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
+| [Radio 1](https://radio1.bg) | Bulgaria | Classic Hits | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
+| [Radio 1 Rock](https://radio1rock.bg) | Bulgaria | Rock | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
+| [Radio City](https://city.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://play.global.audio/city128` | — |
+| [Radio Energy](https://radioenergy.bg) | Bulgaria | Hot AC | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Formerly branded NRJ. |
+| [Radio Veronika](https://radioveronika.bg) | Bulgaria | International | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
+| [Radio Vitosha](https://radiovitosha.com) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/vitosha` | — |
+| [The Voice](https://thevoice.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/thevoice` | — |
+| [Veselina](https://radioveselina.bg) | Bulgaria | Pop-Folk | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselina` | — |
+| [Veselina Folk](https://novaradiogroup.bg) | Bulgaria | Folklore | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselinafolk` | No standalone website. |
 
 <!-- END GENERATED: stations -->
 
@@ -40,8 +51,9 @@ usable instead of rotting into dead links.
 
 Import these into VLC, mpv, or a mobile player to get every station at once.
 
-- [`playlists/all.m3u`](playlists/all.m3u) — all streams.
+- [`playlists/featured.m3u`](playlists/featured.m3u) — the editor's picks.
 - [`playlists/high-quality.m3u`](playlists/high-quality.m3u) — 128 kbps and above.
+- [`playlists/all.m3u`](playlists/all.m3u) — all streams.
 
 ## How to listen
 
@@ -51,13 +63,13 @@ file directly.
 **mpv**
 
 ```sh
-mpv https://play.global.audio/city128
+mpv https://icecast.radiofrance.fr/fip-hifi.aac
 ```
 
 **ffmpeg** — record 10 minutes without re-encoding:
 
 ```sh
-ffmpeg -i https://play.global.audio/city128 -t 600 -c copy radio-city.mp3
+ffmpeg -i https://kexp-mp3-128.streamguys1.com/kexp128.mp3 -t 600 -c copy kexp.mp3
 ```
 
 **Mobile** — VLC, Transistor (Android), or any app that accepts a stream URL
@@ -123,6 +135,7 @@ until someone replaces or removes them.
 | `notes` | no | Caveats such as region limits or low bitrate. |
 | `status` | yes | `working`, `dead`, or `unknown`; set by the checker. |
 | `last_checked` | yes | ISO date, set by the checker. |
+| `featured` | no | `true` marks an editor's pick (⭐ and the featured playlist). |
 
 Prefer streams at 128 kbps or higher, and verify a new stream plays before
 submitting.
