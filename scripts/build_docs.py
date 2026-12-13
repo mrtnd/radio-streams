@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Render the README station table and M3U playlists from stations.yml.
+
+stations.yml is the single source of truth. Never edit the generated files by
+hand; edit the YAML and rerun this script.
+
+Usage:
+    python3 scripts/build_docs.py            # write README section and playlists
+    python3 scripts/build_docs.py --dry-run  # show what would change, write nothing
+    python3 scripts/build_docs.py --check    # exit 1 if generated files are stale
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover - depends on environment
+    sys.exit("PyYAML is required. Install it with: pip install -r requirements.txt")
+
+ROOT = Path(__file__).resolve().parent.parent
+STATIONS_FILE = ROOT / "stations.yml"
+README_FILE = ROOT / "README.md"
+PLAYLIST_DIR = ROOT / "playlists"
+
+BEGIN_MARKER = "<!-- BEGIN GENERATED: stations -->"
+END_MARKER = "<!-- END GENERATED: stations -->"
+
+REQUIRED_FIELDS = (
+    "id",
+    "name",
+    "url",
+    "codec",
+    "bitrate_kbps",
+    "genre",
+    "country",
+    "language",
+    "status",
+    "last_checked",
+)
+
+STATUS_MARKERS = {"working": "✅", "dead": "❌", "unknown": "❔"}
+MIN_QUALITY_KBPS = 128
+
+
+def load_stations() -> list[dict]:
+    """Load and validate stations.yml, returning the station list."""
+    with STATIONS_FILE.open(encoding="utf-8") as handle:
+        data = yaml.safe_load(handle)
+
+    if not isinstance(data, dict) or not isinstance(data.get("stations"), list):
+        fail(f"{STATIONS_FILE.name} must contain a top-level 'stations' list")
+
+    stations = data["stations"]
+    errors = validate_stations(stations)
+    if errors:
+        fail("Invalid stations.yml:\n  " + "\n  ".join(errors))
+
+    return stations
+
+
+def validate_stations(stations: list[dict]) -> list[str]:
+    """Return a list of human-readable validation errors (empty when valid)."""
+    errors: list[str] = []
+    seen_ids: set[str] = set()
+
+    for index, station in enumerate(stations, start=1):
+        if not isinstance(station, dict):
+            errors.append(f"entry #{index}: must be a mapping of fields")
+            continue
+        label = station.get("id") or f"entry #{index}"
+        for field in REQUIRED_FIELDS:
+            if station.get(field) in (None, ""):
+                errors.append(f"{label}: missing required field '{field}'")
+        if station.get("id") in seen_ids:
+            errors.append(f"{label}: duplicate id")
+        seen_ids.add(station.get("id"))
+        if not str(station.get("url", "")).startswith("https://"):
+            errors.append(f"{label}: url must use https://")
+        if station.get("status") not in STATUS_MARKERS:
+            errors.append(f"{label}: status must be one of {', '.join(STATUS_MARKERS)}")
+        bitrate = station.get("bitrate_kbps")
+        if not isinstance(bitrate, int) or bitrate <= 0:
+            errors.append(f"{label}: bitrate_kbps must be a positive integer")
+
+    return errors
+
+
+def escape_cell(value: object) -> str:
+    """Make arbitrary text safe for a Markdown table cell."""
+    return str(value).replace("|", "\\|").replace("\n", " ").strip()
+
+
+def render_station_row(station: dict) -> str:
+    homepage = station.get("homepage")
+    name = escape_cell(station["name"])
+    station_cell = f"[{name}]({homepage})" if homepage else name
+    notes = escape_cell(station["notes"]) if station.get("notes") else "—"
+    status = STATUS_MARKERS[station["status"]]
+    return (
+        f"| {station_cell} | {escape_cell(station['genre'])} "
+        f"| {escape_cell(station['codec'])} | {station['bitrate_kbps']} kbps "
+        f"| {status} | `{station['url']}` | {notes} |"
+    )
+
+
+def render_verification_line(stations: list[dict]) -> str:
+    """Summarise health and the most recent verification date."""
+    checked = sorted(str(s["last_checked"]) for s in stations if s.get("last_checked"))
+    if not checked:
+        return "> ⚠️ Streams have not been verified yet."
+
+    dead = [s["name"] for s in stations if s["status"] == "dead"]
+    total = len(stations)
+    if dead:
+        names = ", ".join(dead)
+        return f"> Last verified **{checked[-1]}**. ⚠️ Reported down: {names}."
+    return f"> Last verified **{checked[-1]}**. All {total} streams reachable."
+
+
+def render_stations_section(stations: list[dict]) -> str:
+    ordered = sorted(stations, key=lambda s: str(s["name"]).casefold())
+    lines = [
+        render_verification_line(stations),
+        "",
+        "| Station | Genre | Codec | Bitrate | Status | Stream URL | Notes |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    lines.extend(render_station_row(station) for station in ordered)
+    return "\n".join(lines) + "\n"
+
+
+def replace_generated_section(readme: str, section: str) -> str:
+    """Swap the content between the generated-section markers."""
+    start = readme.find(BEGIN_MARKER)
+    end = readme.find(END_MARKER)
+    if start == -1 or end == -1 or end < start:
+        fail(f"{README_FILE.name} is missing the generated-section markers")
+
+    before = readme[: start + len(BEGIN_MARKER)]
+    after = readme[end:]
+    return f"{before}\n\n{section}\n{after}"
+
+
+def render_playlist(stations: list[dict], min_bitrate: int) -> str:
+    lines = ["#EXTM3U"]
+    for station in sorted(stations, key=lambda s: str(s["name"]).casefold()):
+        if station["bitrate_kbps"] < min_bitrate or station["status"] == "dead":
+            continue
+        title = f"{station['name']} ({station['codec']}, {station['bitrate_kbps']} kbps)"
+        lines.append(
+            f'#EXTINF:-1 tvg-name="{station["name"]}" '
+            f'group-title="{station["genre"]}",{title}'
+        )
+        lines.append(station["url"])
+    return "\n".join(lines) + "\n"
+
+
+def collect_outputs(stations: list[dict]) -> dict[Path, str]:
+    """Return the desired content of every generated file."""
+    readme = README_FILE.read_text(encoding="utf-8")
+    section = render_stations_section(stations)
+    return {
+        README_FILE: replace_generated_section(readme, section),
+        PLAYLIST_DIR / "all.m3u": render_playlist(stations, min_bitrate=0),
+        PLAYLIST_DIR / "high-quality.m3u": render_playlist(
+            stations, min_bitrate=MIN_QUALITY_KBPS
+        ),
+    }
+
+
+def find_stale_files(outputs: dict[Path, str]) -> list[Path]:
+    """Return output files whose content differs from what is on disk."""
+    stale: list[Path] = []
+    for path, content in outputs.items():
+        if not path.exists() or path.read_text(encoding="utf-8") != content:
+            stale.append(path)
+    return stale
+
+
+def write_outputs(outputs: dict[Path, str]) -> None:
+    for path, content in outputs.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+        print(f"wrote {path.relative_to(ROOT)}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="fail if generated files are out of date")
+    mode.add_argument("--dry-run", action="store_true", help="report changes without writing")
+    args = parser.parse_args()
+
+    outputs = collect_outputs(load_stations())
+    stale = find_stale_files(outputs)
+
+    if args.check:
+        if stale:
+            for path in stale:
+                print(f"out of date: {path.relative_to(ROOT)}", file=sys.stderr)
+            print("Run: python3 scripts/build_docs.py", file=sys.stderr)
+            return 1
+        print("Generated docs are up to date.")
+        return 0
+
+    if args.dry_run:
+        if not stale:
+            print("Nothing to update.")
+            return 0
+        for path in stale:
+            print(f"would update: {path.relative_to(ROOT)}")
+        return 0
+
+    if not stale:
+        print("Nothing to update.")
+        return 0
+    write_outputs({path: outputs[path] for path in stale})
+    return 0
+
+
+def fail(message: str) -> None:
+    print(f"error: {message}", file=sys.stderr)
+    raise SystemExit(2)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except yaml.YAMLError as exc:
+        fail(f"could not parse {STATIONS_FILE.name}: {exc}")
+    except FileNotFoundError as exc:
+        fail(f"missing file: {exc.filename}")

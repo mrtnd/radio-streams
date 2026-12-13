@@ -1,0 +1,157 @@
+stations:
+- id: radio-city
+  name: Radio City
+  url: https://play.global.audio/city128
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://city.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: the-voice
+  name: The Voice
+  url: https://nova-radio.neterra.tv/thevoice
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://thevoice.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: avtoradio
+  name: Avtoradio
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://avtoradio.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: magic-fm
+  name: Magic FM
+  url: https://nova-radio.neterra.tv/magicfm
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://magic.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: magic-party
+  name: Magic Party
+  url: https://nova-radio.neterra.tv/magicparty
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://novaradiogroup.bg
+  notes: No standalone website.
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-1
+  name: Radio 1
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Classic Hits
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radio1.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-1-rock
+  name: Radio 1 Rock
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Rock
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radio1rock.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-energy
+  name: Radio Energy
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Hot AC
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radioenergy.bg
+  notes: Formerly branded NRJ.
+  status: working
+  last_checked: '2026-12-13'
+- id: energy-90s
+  name: Energy 90s
+  url: https://play.global.audio/energy-90s.aac
+  codec: AAC
+  bitrate_kbps: 48
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radioenergy.bg
+  notes: Low quality source (48 kbps); the only sub-128 kbps stream here.
+  status: working
+  last_checked: '2026-12-13'
+- id: vitosha
+  name: Radio Vitosha
+  url: https://nova-radio.neterra.tv/vitosha
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radiovitosha.com
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: veselina-folk
+  name: Veselina Folk
+  url: https://nova-radio.neterra.tv/veselinafolk
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Folklore
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://novaradiogroup.bg
+  notes: No standalone website.
+  status: working
+  last_checked: '2026-12-13'
+- id: veselina
+  name: Veselina
+  url: https://nova-radio.neterra.tv/veselina
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop-Folk
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radioveselina.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'
+- id: veronika
+  name: Radio Veronika
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: International
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radioveronika.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-13'

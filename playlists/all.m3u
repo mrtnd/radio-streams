@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Avtoradio" group-title="Top 40",Avtoradio (AAC, 128 kbps)
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+#EXTINF:-1 tvg-name="Energy 90s" group-title="Pop",Energy 90s (AAC, 48 kbps)
+https://play.global.audio/energy-90s.aac
+#EXTINF:-1 tvg-name="Magic FM" group-title="Pop",Magic FM (MP3, 128 kbps)
+https://nova-radio.neterra.tv/magicfm
+#EXTINF:-1 tvg-name="Magic Party" group-title="Pop",Magic Party (MP3, 128 kbps)
+https://nova-radio.neterra.tv/magicparty
+#EXTINF:-1 tvg-name="Radio 1" group-title="Classic Hits",Radio 1 (AAC, 128 kbps)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
+#EXTINF:-1 tvg-name="Radio 1 Rock" group-title="Rock",Radio 1 Rock (AAC, 128 kbps)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+#EXTINF:-1 tvg-name="Radio City" group-title="Pop",Radio City (MP3, 128 kbps)
+https://play.global.audio/city128
+#EXTINF:-1 tvg-name="Radio Energy" group-title="Hot AC",Radio Energy (AAC, 128 kbps)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
+#EXTINF:-1 tvg-name="Radio Veronika" group-title="International",Radio Veronika (AAC, 128 kbps)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac
+#EXTINF:-1 tvg-name="Radio Vitosha" group-title="Pop",Radio Vitosha (MP3, 128 kbps)
+https://nova-radio.neterra.tv/vitosha
+#EXTINF:-1 tvg-name="The Voice" group-title="Pop",The Voice (MP3, 128 kbps)
+https://nova-radio.neterra.tv/thevoice
+#EXTINF:-1 tvg-name="Veselina" group-title="Pop-Folk",Veselina (MP3, 128 kbps)
+https://nova-radio.neterra.tv/veselina
+#EXTINF:-1 tvg-name="Veselina Folk" group-title="Folklore",Veselina Folk (MP3, 128 kbps)
+https://nova-radio.neterra.tv/veselinafolk

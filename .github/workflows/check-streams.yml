@@ -1,0 +1,57 @@
+name: Check streams
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate streams
+        id: check
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python3 scripts/check_streams.py --timeout 20 | tee stream-report.md
+
+      - name: Open or update issue
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          label=$(gh label list --search stream-check --json name \
+            --jq '.[] | select(.name == "stream-check") | .name')
+          if [ -z "$label" ]; then
+            gh label create stream-check \
+              --color FBCA04 \
+              --description "Automated stream health report"
+          fi
+
+          issue=$(gh issue list --label stream-check --state open \
+            --json number --jq '.[0].number // empty')
+          if [ -z "$issue" ]; then
+            gh issue create \
+              --title "Unreachable radio streams" \
+              --label stream-check \
+              --body-file stream-report.md
+          else
+            gh issue comment "$issue" --body-file stream-report.md
+          fi
