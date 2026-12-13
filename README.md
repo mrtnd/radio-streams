@@ -1,26 +1,23 @@
 # Radio streams
 
-Curated collection of **direct** stream URLs for music radio stations from
-around the world. Every entry is checked automatically each week, so the list
-stays usable instead of rotting into dead links.
+Curated collection of **direct** stream URLs for English- and
+Bulgarian-language music radio stations. Every entry is checked automatically
+each week, so the list stays usable instead of rotting into dead links.
 
 - Copy a URL straight into a player — no player pages, ads, or JavaScript.
 - Quality metadata (country, genre, codec, bitrate) is listed per station.
 - ⭐ marks editor's picks — a good starting point if you are new.
+- Only English- and Bulgarian-language stations are listed.
 - No expiring tokens, no geo-playlist wrappers, HTTPS wherever available.
 
 ## Stations
 
 <!-- BEGIN GENERATED: stations -->
 
-> Last verified **2026-12-13**. All 23 streams reachable.
+> Last verified **2026-12-13**. All 19 streams reachable.
 
 | Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [⭐ FIP](https://www.radiofrance.fr/fip) | France | Eclectic | AAC | 192 kbps | ✅ | `https://icecast.radiofrance.fr/fip-hifi.aac` | Public broadcaster (Radio France); commercial-free. |
-| [⭐ FluxFM](https://www.fluxfm.de) | Germany | Indie | MP3 | 128 kbps | ✅ | `https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3` | Berlin independent station; ad-supported. |
-| [⭐ Venice Classic Radio](https://www.veniceclassicradio.eu) | Italy | Classical | MP3 | 128 kbps | ✅ | `https://uk2.streamingpulse.com/ssl/vcr1` | Classical repertoire with minimal interruption. |
-| [⭐ Radio Swiss Jazz](https://www.radioswissjazz.ch) | Switzerland | Jazz | MP3 | 128 kbps | ✅ | `https://stream.srg-ssr.ch/m/rsj/mp3_128` | Public broadcaster; commercial-free jazz. |
 | [⭐ NTS Radio](https://www.nts.live) | United Kingdom | Eclectic | MP3 | 256 kbps | ✅ | `https://streams.radiomast.io/nts1` | London-based; a second channel is available at streams.radiomast.io/nts2. |
 | [⭐ KEXP](https://kexp.org) | United States | Indie | MP3 | 128 kbps | ✅ | `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Listener-supported Seattle station with a strong live-session archive. |
 | [⭐ Radio Paradise](https://radioparadise.com) | United States | Eclectic | AAC | 320 kbps | ✅ | `https://stream.radioparadise.com/aac-320` | Listener-supported and commercial-free; several curated mixes. |
@@ -71,15 +68,13 @@ station list.
 | --- | --- | --- | --- |
 | Ambient/Chill | 1 | [M3U](playlists/genre/ambient-chill.m3u) | [PLS](playlists/genre/ambient-chill.pls) |
 | Classic Hits | 1 | [M3U](playlists/genre/classic-hits.m3u) | [PLS](playlists/genre/classic-hits.pls) |
-| Classical | 1 | [M3U](playlists/genre/classical.m3u) | [PLS](playlists/genre/classical.pls) |
-| Eclectic | 3 | [M3U](playlists/genre/eclectic.m3u) | [PLS](playlists/genre/eclectic.pls) |
+| Eclectic | 2 | [M3U](playlists/genre/eclectic.m3u) | [PLS](playlists/genre/eclectic.pls) |
 | Folklore | 1 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
 | Freeform | 1 | [M3U](playlists/genre/freeform.m3u) | [PLS](playlists/genre/freeform.pls) |
 | Hot AC | 1 | [M3U](playlists/genre/hot-ac.m3u) | [PLS](playlists/genre/hot-ac.pls) |
-| Indie | 2 | [M3U](playlists/genre/indie.m3u) | [PLS](playlists/genre/indie.pls) |
+| Indie | 1 | [M3U](playlists/genre/indie.m3u) | [PLS](playlists/genre/indie.pls) |
 | Indie/Rock | 1 | [M3U](playlists/genre/indie-rock.m3u) | [PLS](playlists/genre/indie-rock.pls) |
 | International | 1 | [M3U](playlists/genre/international.m3u) | [PLS](playlists/genre/international.pls) |
-| Jazz | 1 | [M3U](playlists/genre/jazz.m3u) | [PLS](playlists/genre/jazz.pls) |
 | Pop | 6 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
 | Pop-Folk | 1 | [M3U](playlists/genre/pop-folk.m3u) | [PLS](playlists/genre/pop-folk.pls) |
 | Rock | 1 | [M3U](playlists/genre/rock.m3u) | [PLS](playlists/genre/rock.pls) |
@@ -147,10 +142,11 @@ until someone replaces or removes them.
 
 1. Find a **direct** stream URL — the URL a player uses, not a station website
    or embed page. HTTPS is required; expiring tokens and DRM are not accepted.
-2. Add the station to [`stations.yml`](stations.yml).
-3. Run `python3 scripts/build_docs.py` to regenerate the README table and
+2. The station must broadcast primarily in **English or Bulgarian**.
+3. Add the station to [`stations.yml`](stations.yml).
+4. Run `python3 scripts/build_docs.py` to regenerate the README table and
    playlists.
-4. Open a pull request.
+5. Open a pull request.
 
 `stations.yml` is the only file you should edit by hand; the README table and
 `playlists/` are generated from it.
@@ -164,7 +160,7 @@ until someone replaces or removes them.
 | `bitrate_kbps` | yes | Nominal bitrate as a number. |
 | `genre` | yes | Short genre label. |
 | `country` | yes | Country name. |
-| `language` | yes | Primary spoken language. |
+| `language` | yes | `English` or `Bulgarian`. |
 | `homepage` | no | Station website. |
 | `notes` | no | Caveats such as region limits or low bitrate. |
 | `status` | yes | `working`, `dead`, or `unknown`; set by the checker. |

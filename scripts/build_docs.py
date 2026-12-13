@@ -48,6 +48,7 @@ REQUIRED_FIELDS = (
 
 STATUS_MARKERS = {"working": "✅", "dead": "❌", "unknown": "❔"}
 MIN_QUALITY_KBPS = 128
+ALLOWED_LANGUAGES = {"english", "bulgarian"}
 
 
 def load_stations() -> list[dict]:
@@ -86,6 +87,9 @@ def validate_stations(stations: list[dict]) -> list[str]:
             errors.append(f"{label}: url must use https://")
         if station.get("status") not in STATUS_MARKERS:
             errors.append(f"{label}: status must be one of {', '.join(STATUS_MARKERS)}")
+        language = station.get("language")
+        if language and str(language).casefold() not in ALLOWED_LANGUAGES:
+            errors.append(f"{label}: language must be English or Bulgarian")
         if "featured" in station and not isinstance(station["featured"], bool):
             errors.append(f"{label}: featured must be true or false")
         bitrate = station.get("bitrate_kbps")

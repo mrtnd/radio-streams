@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1,FIP
-https://icecast.radiofrance.fr/fip-hifi.aac
-#EXTINF:-1,FluxFM
-https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
-#EXTINF:-1,Venice Classic Radio
-https://uk2.streamingpulse.com/ssl/vcr1
-#EXTINF:-1,Radio Swiss Jazz
-https://stream.srg-ssr.ch/m/rsj/mp3_128
 #EXTINF:-1,NTS Radio
 https://streams.radiomast.io/nts1
 #EXTINF:-1,KEXP
