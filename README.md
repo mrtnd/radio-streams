@@ -63,6 +63,30 @@ PLS stores titles in explicit `TitleN=` fields, so nothing is guessed from the
 opening a remote `.m3u` URL can play as one continuous stream instead of a
 station list.
 
+### Genre playlists
+
+<!-- BEGIN GENERATED: genre-playlists -->
+
+| Genre | Stations | M3U | PLS |
+| --- | --- | --- | --- |
+| Ambient/Chill | 1 | [M3U](playlists/genre/ambient-chill.m3u) | [PLS](playlists/genre/ambient-chill.pls) |
+| Classic Hits | 1 | [M3U](playlists/genre/classic-hits.m3u) | [PLS](playlists/genre/classic-hits.pls) |
+| Classical | 1 | [M3U](playlists/genre/classical.m3u) | [PLS](playlists/genre/classical.pls) |
+| Eclectic | 3 | [M3U](playlists/genre/eclectic.m3u) | [PLS](playlists/genre/eclectic.pls) |
+| Folklore | 1 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
+| Freeform | 1 | [M3U](playlists/genre/freeform.m3u) | [PLS](playlists/genre/freeform.pls) |
+| Hot AC | 1 | [M3U](playlists/genre/hot-ac.m3u) | [PLS](playlists/genre/hot-ac.pls) |
+| Indie | 2 | [M3U](playlists/genre/indie.m3u) | [PLS](playlists/genre/indie.pls) |
+| Indie/Rock | 1 | [M3U](playlists/genre/indie-rock.m3u) | [PLS](playlists/genre/indie-rock.pls) |
+| International | 1 | [M3U](playlists/genre/international.m3u) | [PLS](playlists/genre/international.pls) |
+| Jazz | 1 | [M3U](playlists/genre/jazz.m3u) | [PLS](playlists/genre/jazz.pls) |
+| Pop | 6 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
+| Pop-Folk | 1 | [M3U](playlists/genre/pop-folk.m3u) | [PLS](playlists/genre/pop-folk.pls) |
+| Rock | 1 | [M3U](playlists/genre/rock.m3u) | [PLS](playlists/genre/rock.pls) |
+| Top 40 | 1 | [M3U](playlists/genre/top-40.m3u) | [PLS](playlists/genre/top-40.pls) |
+
+<!-- END GENERATED: genre-playlists -->
+
 ## How to listen
 
 **VLC** — *Media → Open Network Stream…* and paste a URL, or open a playlist
@@ -156,6 +180,7 @@ submitting.
 stations.yml             source of truth (edit this)
 README.md                generated station table + docs
 playlists/               generated M3U and PLS playlists
+playlists/genre/         per-genre M3U and PLS playlists
 scripts/build_docs.py    regenerates README table and playlists
 scripts/check_streams.py validates streams and updates status
 .github/workflows/       CI and weekly stream checks

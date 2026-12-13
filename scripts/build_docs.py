@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -25,9 +26,12 @@ ROOT = Path(__file__).resolve().parent.parent
 STATIONS_FILE = ROOT / "stations.yml"
 README_FILE = ROOT / "README.md"
 PLAYLIST_DIR = ROOT / "playlists"
+GENRE_DIR = PLAYLIST_DIR / "genre"
 
 BEGIN_MARKER = "<!-- BEGIN GENERATED: stations -->"
 END_MARKER = "<!-- END GENERATED: stations -->"
+GENRES_BEGIN_MARKER = "<!-- BEGIN GENERATED: genre-playlists -->"
+GENRES_END_MARKER = "<!-- END GENERATED: genre-playlists -->"
 
 REQUIRED_FIELDS = (
     "id",
@@ -147,16 +151,16 @@ def render_stations_section(stations: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def replace_generated_section(readme: str, section: str) -> str:
-    """Swap the content between the generated-section markers."""
-    start = readme.find(BEGIN_MARKER)
-    end = readme.find(END_MARKER)
-    if start == -1 or end == -1 or end < start:
-        fail(f"{README_FILE.name} is missing the generated-section markers")
+def replace_generated_section(
+    text: str, begin: str, end: str, section: str
+) -> str:
+    """Swap the content between a pair of generated-section markers."""
+    start = text.find(begin)
+    finish = text.find(end)
+    if start == -1 or finish == -1 or finish < start:
+        fail(f"{README_FILE.name} is missing the marker {begin}")
 
-    before = readme[: start + len(BEGIN_MARKER)]
-    after = readme[end:]
-    return f"{before}\n\n{section}\n{after}"
+    return f"{text[: start + len(begin)]}\n\n{section}\n{text[finish:]}"
 
 
 def playlist_title(station: dict) -> str:
@@ -207,12 +211,59 @@ def select_stations(
     return selected
 
 
+def genre_slug(genre: str) -> str:
+    """Return a filename-safe slug for a genre label."""
+    slug = re.sub(r"[^a-z0-9]+", "-", str(genre).casefold()).strip("-")
+    return slug or "other"
+
+
+def group_by_genre(stations: list[dict]) -> dict[str, tuple[str, list[dict]]]:
+    """Group stations by genre slug; fail on distinct genres sharing a slug."""
+    groups: dict[str, tuple[str, list[dict]]] = {}
+    for station in stations:
+        slug = genre_slug(station["genre"])
+        existing = groups.get(slug)
+        if existing and existing[0].casefold() != str(station["genre"]).casefold():
+            fail(
+                f"genres '{existing[0]}' and '{station['genre']}' "
+                f"share the slug '{slug}'"
+            )
+        groups.setdefault(slug, (str(station["genre"]), []))[1].append(station)
+    return groups
+
+
+def render_genre_section(stations: list[dict]) -> str:
+    groups = group_by_genre(stations)
+    lines = [
+        "| Genre | Stations | M3U | PLS |",
+        "| --- | --- | --- | --- |",
+    ]
+    for slug, (genre, members) in sorted(
+        groups.items(), key=lambda item: item[1][0].casefold()
+    ):
+        lines.append(
+            f"| {escape_cell(genre)} | {len(members)} "
+            f"| [M3U](playlists/genre/{slug}.m3u) "
+            f"| [PLS](playlists/genre/{slug}.pls) |"
+        )
+    return "\n".join(lines) + "\n"
+
+
 def collect_outputs(stations: list[dict]) -> dict[Path, str]:
     """Return the desired content of every generated file."""
     readme = README_FILE.read_text(encoding="utf-8")
-    section = render_stations_section(stations)
-    return {
-        README_FILE: replace_generated_section(readme, section),
+    readme = replace_generated_section(
+        readme,
+        GENRES_BEGIN_MARKER,
+        GENRES_END_MARKER,
+        render_genre_section(stations),
+    )
+    readme = replace_generated_section(
+        readme, BEGIN_MARKER, END_MARKER, render_stations_section(stations)
+    )
+
+    outputs: dict[Path, str] = {
+        README_FILE: readme,
         PLAYLIST_DIR / "all.m3u": render_playlist(stations),
         PLAYLIST_DIR / "high-quality.m3u": render_playlist(
             stations, min_bitrate=MIN_QUALITY_KBPS
@@ -224,6 +275,10 @@ def collect_outputs(stations: list[dict]) -> dict[Path, str]:
         ),
         PLAYLIST_DIR / "featured.pls": render_pls(stations, featured_only=True),
     }
+    for slug, (_, members) in group_by_genre(stations).items():
+        outputs[GENRE_DIR / f"{slug}.m3u"] = render_playlist(members)
+        outputs[GENRE_DIR / f"{slug}.pls"] = render_pls(members)
+    return outputs
 
 
 def find_stale_files(outputs: dict[Path, str]) -> list[Path]:
@@ -235,11 +290,28 @@ def find_stale_files(outputs: dict[Path, str]) -> list[Path]:
     return stale
 
 
+def find_orphaned_playlists(outputs: dict[Path, str]) -> list[Path]:
+    """Return genre playlists on disk that no longer correspond to a genre."""
+    if not GENRE_DIR.exists():
+        return []
+    return sorted(
+        path
+        for path in GENRE_DIR.iterdir()
+        if path.is_file() and path.suffix in {".m3u", ".pls"} and path not in outputs
+    )
+
+
 def write_outputs(outputs: dict[Path, str]) -> None:
     for path, content in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
         print(f"wrote {path.relative_to(ROOT)}")
+
+
+def remove_files(paths: list[Path]) -> None:
+    for path in paths:
+        path.unlink()
+        print(f"removed {path.relative_to(ROOT)}")
 
 
 def main() -> int:
@@ -251,28 +323,34 @@ def main() -> int:
 
     outputs = collect_outputs(load_stations())
     stale = find_stale_files(outputs)
+    orphans = find_orphaned_playlists(outputs)
 
     if args.check:
-        if stale:
+        if stale or orphans:
             for path in stale:
                 print(f"out of date: {path.relative_to(ROOT)}", file=sys.stderr)
+            for path in orphans:
+                print(f"orphaned: {path.relative_to(ROOT)}", file=sys.stderr)
             print("Run: python3 scripts/build_docs.py", file=sys.stderr)
             return 1
         print("Generated docs are up to date.")
         return 0
 
     if args.dry_run:
-        if not stale:
+        if not stale and not orphans:
             print("Nothing to update.")
             return 0
         for path in stale:
             print(f"would update: {path.relative_to(ROOT)}")
+        for path in orphans:
+            print(f"would remove: {path.relative_to(ROOT)}")
         return 0
 
-    if not stale:
+    if not stale and not orphans:
         print("Nothing to update.")
         return 0
     write_outputs({path: outputs[path] for path in stale})
+    remove_files(orphans)
     return 0
 
 

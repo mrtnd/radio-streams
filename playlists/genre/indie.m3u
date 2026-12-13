@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,FluxFM
+https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
+#EXTINF:-1,KEXP
+https://kexp-mp3-128.streamguys1.com/kexp128.mp3

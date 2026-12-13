@@ -1,0 +1,9 @@
+[playlist]
+NumberOfEntries=2
+File1=https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
+Title1=FluxFM
+Length1=-1
+File2=https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+Title2=KEXP
+Length2=-1
+Version=2
