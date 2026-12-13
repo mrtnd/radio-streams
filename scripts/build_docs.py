@@ -266,6 +266,7 @@ def collect_outputs(stations: list[dict]) -> dict[Path, str]:
         readme, BEGIN_MARKER, END_MARKER, render_stations_section(stations)
     )
 
+    bulgarian = [station for station in stations if station["country"] == "Bulgaria"]
     outputs: dict[Path, str] = {
         README_FILE: readme,
         PLAYLIST_DIR / "all.m3u": render_playlist(stations),
@@ -278,6 +279,8 @@ def collect_outputs(stations: list[dict]) -> dict[Path, str]:
             stations, min_bitrate=MIN_QUALITY_KBPS
         ),
         PLAYLIST_DIR / "featured.pls": render_pls(stations, featured_only=True),
+        PLAYLIST_DIR / "bulgarian.m3u": render_playlist(bulgarian),
+        PLAYLIST_DIR / "bulgarian.pls": render_pls(bulgarian),
     }
     for slug, (_, members) in group_by_genre(stations).items():
         outputs[GENRE_DIR / f"{slug}.m3u"] = render_playlist(members)

@@ -7,6 +7,8 @@ https://nova-radio.neterra.tv/magicfm
 https://nova-radio.neterra.tv/magicparty
 #EXTINF:-1,Radio City
 https://play.global.audio/city128
+#EXTINF:-1,Radio FM+
+https://pulsar.atlantis.bg:8443/fmplusnew
 #EXTINF:-1,Radio Vitosha
 https://nova-radio.neterra.tv/vitosha
 #EXTINF:-1,The Voice

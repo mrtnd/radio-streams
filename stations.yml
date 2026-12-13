@@ -233,3 +233,123 @@ stations:
   featured: true
   status: working
   last_checked: '2026-12-13'
+- id: bnr-horizont
+  name: BNR Horizont
+  url: https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
+  codec: HLS
+  bitrate_kbps: 40
+  genre: News/Talk
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://bnr.bg/horizont
+  notes: National public broadcaster; HLS stream (~40 kbps).
+  status: working
+  last_checked: '2026-12-13'
+- id: bg-radio
+  name: BG Radio
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Bulgarian Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://www.bgradio.bg
+  notes: Bulgarian music; part of Radioplay Media.
+  status: working
+  last_checked: '2026-12-13'
+- id: darik-radio
+  name: Darik Radio
+  url: https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+  codec: MP3
+  bitrate_kbps: 320
+  genre: News/Talk
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://darik.bg
+  notes: News and talk; 320 kbps MP3.
+  status: working
+  last_checked: '2026-12-13'
+- id: bnr-hristo-botev
+  name: BNR Hristo Botev
+  url: https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+  codec: HLS
+  bitrate_kbps: 140
+  genre: Culture/Classical
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://bnr.bg/hristobotev
+  notes: National culture channel; HLS stream (~140 kbps).
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-fresh
+  name: Radio Fresh
+  url: https://streamer.atlantis.bg:8443/fresh
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radiofresh.bg
+  notes: CHR/hit music.
+  status: working
+  last_checked: '2026-12-13'
+- id: n-joy
+  name: N-Joy
+  url: https://cdn.bweb.bg/radio/njoy.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://njoy.bg
+  notes: CHR/dance.
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-fm-plus
+  name: Radio FM+
+  url: https://pulsar.atlantis.bg:8443/fmplusnew
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://www.fmplus.bg
+  notes: Pop hits.
+  status: working
+  last_checked: '2026-12-13'
+- id: radio-nova
+  name: Radio Nova
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Electronic
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://www.radionova.bg
+  notes: Electronic and dance; part of Radioplay Media.
+  status: working
+  last_checked: '2026-12-13'
+- id: nova-news
+  name: Nova News
+  url: https://play.global.audio/novanewshi.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: News/Talk
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://nova.bg
+  notes: News and talk.
+  status: working
+  last_checked: '2026-12-13'
+- id: z-rock
+  name: Z-Rock
+  url: https://cdn.bweb.bg/radio/z-rock.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Rock
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://zrock.bg
+  notes: Rock and metal.
+  status: working
+  last_checked: '2026-12-13'
