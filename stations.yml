@@ -104,7 +104,7 @@ stations:
   country: Bulgaria
   language: Bulgarian
   homepage: https://radioenergy.bg
-  notes: Low quality source (48 kbps); the only sub-128 kbps stream here.
+  notes: Low quality source (48 kbps AAC).
   status: working
   last_checked: '2026-12-13'
 - id: vitosha

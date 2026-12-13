@@ -38,6 +38,7 @@ AUDIO_CONTENT_TYPES = {
     "audio/mp3": "MP3",
     "audio/aac": "AAC",
     "audio/aacp": "AAC",
+    "audio/x-aac": "AAC",
     "audio/ogg": "OGG",
     "audio/flac": "FLAC",
     "application/ogg": "OGG",
@@ -62,6 +63,13 @@ def load_stations() -> list[dict]:
     stations = data.get("stations") if isinstance(data, dict) else None
     if not isinstance(stations, list):
         fail(f"{STATIONS_FILE.name} must contain a top-level 'stations' list")
+
+    for index, station in enumerate(stations, start=1):
+        if not isinstance(station, dict) or not station.get("name") or not station.get("url"):
+            fail(f"{STATIONS_FILE.name}: entry #{index} must have 'name' and 'url'")
+        if not str(station["url"]).startswith("https://"):
+            fail(f"{STATIONS_FILE.name}: entry #{index} url must use https://")
+
     return stations
 
 
@@ -73,7 +81,12 @@ def probe(url: str, timeout: int) -> ProbeResult:
             headers = response.headers
             content_type = headers.get_content_type()
             icy_name = headers.get("icy-name")
-            if content_type not in AUDIO_CONTENT_TYPES and not icy_name:
+            is_audio = (
+                content_type.startswith("audio/")
+                or content_type in AUDIO_CONTENT_TYPES
+                or bool(icy_name)
+            )
+            if not is_audio:
                 return ProbeResult(False, f"not an audio stream ({content_type})")
 
             codec = AUDIO_CONTENT_TYPES.get(content_type)
@@ -134,7 +147,8 @@ def render_report(rows: list[tuple[dict, ProbeResult, list[str]]], today: str) -
     for station, result, warnings in rows:
         mark = "✅" if result.ok else "❌"
         details = [result.detail, *warnings]
-        lines.append(f"| {station['name']} | {mark} | {'; '.join(details)} |")
+        name = station["name"].replace("|", "\\|")
+        lines.append(f"| {name} | {mark} | {'; '.join(details)} |")
 
     working = sum(1 for _, result, _ in rows if result.ok)
     lines.extend(["", f"**{working}/{len(rows)} streams reachable.**"])
@@ -169,6 +183,8 @@ def main() -> int:
         "--timeout", type=int, default=DEFAULT_TIMEOUT, help="per-stream timeout in seconds"
     )
     args = parser.parse_args()
+    if args.timeout <= 0:
+        parser.error("--timeout must be a positive number of seconds")
 
     stations = load_stations()
     rows = check_stations(stations, args.timeout)

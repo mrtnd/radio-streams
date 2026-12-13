@@ -28,7 +28,7 @@ stays usable instead of rotting into dead links.
 | [⭐ The Current](https://www.thecurrent.org) | United States | Indie/Rock | MP3 | 128 kbps | ✅ | `https://current.stream.publicradio.org/current.mp3` | Minnesota Public Radio's music station. |
 | [⭐ WFMU](https://wfmu.org) | United States | Freeform | MP3 | 128 kbps | ✅ | `https://stream0.wfmu.org/freeform-128k` | Freeform, listener-supported station known for experimental programming. |
 | [Avtoradio](https://avtoradio.bg) | Bulgaria | Top 40 | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
-| [Energy 90s](https://radioenergy.bg) | Bulgaria | Pop | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps); the only sub-128 kbps stream here. |
+| [Energy 90s](https://radioenergy.bg) | Bulgaria | Pop | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps AAC). |
 | [Magic FM](https://magic.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicfm` | — |
 | [Magic Party](https://novaradiogroup.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
 | [Radio 1](https://radio1.bg) | Bulgaria | Classic Hits | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
@@ -52,8 +52,8 @@ stays usable instead of rotting into dead links.
 Import these into VLC, mpv, or a mobile player to get every station at once.
 
 - [`playlists/featured.m3u`](playlists/featured.m3u) — the editor's picks.
-- [`playlists/high-quality.m3u`](playlists/high-quality.m3u) — 128 kbps and above.
-- [`playlists/all.m3u`](playlists/all.m3u) — all streams.
+- [`playlists/high-quality.m3u`](playlists/high-quality.m3u) — working streams at 128 kbps and above.
+- [`playlists/all.m3u`](playlists/all.m3u) — all currently working streams.
 
 ## How to listen
 
@@ -82,7 +82,9 @@ stops working:
 
 | Type | Example host | Notes |
 | --- | --- | --- |
-| Icecast/Shoutcast direct | `play.global.audio`, `nova-radio.neterra.tv` | Stable; responds with `icy-*` headers. Neterra streams may be region-limited. |
+| Icecast/Shoutcast direct | `play.global.audio`, `ice2.somafm.com` | Stable; responds with `icy-*` headers. Some broadcasters restrict by region. |
+| Cloud relay | `kexp-mp3-128.streamguys1.com`, `streams.radiomast.io` | The entry URL redirects to an edge node; store the entry URL, not the resolved one. |
+| Broadcaster CDN | `stream.srg-ssr.ch`, `streams.fluxfm.de` | May hop through several hosts or append a short-lived token; the entry URL is stable. |
 | StreamTheWorld redirect | `playerservices.streamtheworld.com` | Returns a `302` to a rotating CDN host. Always store the redirect URL, never the resolved host. |
 
 All stream URLs in this repo are direct stream endpoints, not web player pages.
@@ -143,12 +145,12 @@ submitting.
 ## Repository layout
 
 ```
-stations.yml            source of truth (edit this)
-README.md               generated station table + docs
-playlists/              generated M3U playlists
-scripts/build_docs.py   regenerates README table and playlists
+stations.yml             source of truth (edit this)
+README.md                generated station table + docs
+playlists/               generated M3U playlists
+scripts/build_docs.py    regenerates README table and playlists
 scripts/check_streams.py validates streams and updates status
-.github/workflows/      CI and weekly stream checks
+.github/workflows/       CI and weekly stream checks
 ```
 
 ## Disclaimer

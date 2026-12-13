@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          label=$(gh label list --search stream-check --json name \
+          label=$(gh label list --search stream-check --limit 100 --json name \
             --jq '.[] | select(.name == "stream-check") | .name')
           if [ -z "$label" ]; then
             gh label create stream-check \
