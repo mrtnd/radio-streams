@@ -159,6 +159,16 @@ def replace_generated_section(readme: str, section: str) -> str:
     return f"{before}\n\n{section}\n{after}"
 
 
+def playlist_title(station: dict) -> str:
+    """Return a title VLC and other players render intact.
+
+    VLC splits the EXTINF title on commas (artist/name convention), and a
+    comma inside the title silently truncates it. Keep titles comma-free.
+    """
+    title = f"{station['name']} ({station['codec']} {station['bitrate_kbps']} kbps)"
+    return title.replace(",", "·")
+
+
 def render_playlist(
     stations: list[dict], min_bitrate: int = 0, featured_only: bool = False
 ) -> str:
@@ -168,11 +178,9 @@ def render_playlist(
             continue
         if featured_only and not station.get("featured"):
             continue
-        title = f"{station['name']} ({station['codec']}, {station['bitrate_kbps']} kbps)"
-        lines.append(
-            f'#EXTINF:-1 tvg-name="{station["name"]}" '
-            f'group-title="{station["genre"]}",{title}'
-        )
+        # Plain EXTINF keeps maximum player compatibility; VLC iOS drops
+        # IPTV attributes and mishandles commas in titles.
+        lines.append(f"#EXTINF:-1,{playlist_title(station)}")
         lines.append(station["url"])
     return "\n".join(lines) + "\n"
 

@@ -55,6 +55,11 @@ Import these into VLC, mpv, or a mobile player to get every station at once.
 - [`playlists/high-quality.m3u`](playlists/high-quality.m3u) — working streams at 128 kbps and above.
 - [`playlists/all.m3u`](playlists/all.m3u) — all currently working streams.
 
+The playlists use plain `#EXTINF` lines so they render correctly in VLC, and
+titles are kept free of commas because VLC treats a comma as a separator. On
+iOS VLC, download the playlist and open it from local storage; opening a remote
+`.m3u` URL can play as one continuous stream instead of a station list.
+
 ## How to listen
 
 **VLC** — *Media → Open Network Stream…* and paste a URL, or open a playlist

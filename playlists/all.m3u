@@ -1,47 +1,47 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="FIP" group-title="Eclectic",FIP (AAC, 192 kbps)
+#EXTINF:-1,FIP (AAC 192 kbps)
 https://icecast.radiofrance.fr/fip-hifi.aac
-#EXTINF:-1 tvg-name="FluxFM" group-title="Indie",FluxFM (MP3, 128 kbps)
+#EXTINF:-1,FluxFM (MP3 128 kbps)
 https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
-#EXTINF:-1 tvg-name="Venice Classic Radio" group-title="Classical",Venice Classic Radio (MP3, 128 kbps)
+#EXTINF:-1,Venice Classic Radio (MP3 128 kbps)
 https://uk2.streamingpulse.com/ssl/vcr1
-#EXTINF:-1 tvg-name="Radio Swiss Jazz" group-title="Jazz",Radio Swiss Jazz (MP3, 128 kbps)
+#EXTINF:-1,Radio Swiss Jazz (MP3 128 kbps)
 https://stream.srg-ssr.ch/m/rsj/mp3_128
-#EXTINF:-1 tvg-name="NTS Radio" group-title="Eclectic",NTS Radio (MP3, 256 kbps)
+#EXTINF:-1,NTS Radio (MP3 256 kbps)
 https://streams.radiomast.io/nts1
-#EXTINF:-1 tvg-name="KEXP" group-title="Indie",KEXP (MP3, 128 kbps)
+#EXTINF:-1,KEXP (MP3 128 kbps)
 https://kexp-mp3-128.streamguys1.com/kexp128.mp3
-#EXTINF:-1 tvg-name="Radio Paradise" group-title="Eclectic",Radio Paradise (AAC, 320 kbps)
+#EXTINF:-1,Radio Paradise (AAC 320 kbps)
 https://stream.radioparadise.com/aac-320
-#EXTINF:-1 tvg-name="SomaFM Groove Salad" group-title="Ambient/Chill",SomaFM Groove Salad (MP3, 128 kbps)
+#EXTINF:-1,SomaFM Groove Salad (MP3 128 kbps)
 https://ice2.somafm.com/groovesalad-128-mp3
-#EXTINF:-1 tvg-name="The Current" group-title="Indie/Rock",The Current (MP3, 128 kbps)
+#EXTINF:-1,The Current (MP3 128 kbps)
 https://current.stream.publicradio.org/current.mp3
-#EXTINF:-1 tvg-name="WFMU" group-title="Freeform",WFMU (MP3, 128 kbps)
+#EXTINF:-1,WFMU (MP3 128 kbps)
 https://stream0.wfmu.org/freeform-128k
-#EXTINF:-1 tvg-name="Avtoradio" group-title="Top 40",Avtoradio (AAC, 128 kbps)
+#EXTINF:-1,Avtoradio (AAC 128 kbps)
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
-#EXTINF:-1 tvg-name="Energy 90s" group-title="Pop",Energy 90s (AAC, 48 kbps)
+#EXTINF:-1,Energy 90s (AAC 48 kbps)
 https://play.global.audio/energy-90s.aac
-#EXTINF:-1 tvg-name="Magic FM" group-title="Pop",Magic FM (MP3, 128 kbps)
+#EXTINF:-1,Magic FM (MP3 128 kbps)
 https://nova-radio.neterra.tv/magicfm
-#EXTINF:-1 tvg-name="Magic Party" group-title="Pop",Magic Party (MP3, 128 kbps)
+#EXTINF:-1,Magic Party (MP3 128 kbps)
 https://nova-radio.neterra.tv/magicparty
-#EXTINF:-1 tvg-name="Radio 1" group-title="Classic Hits",Radio 1 (AAC, 128 kbps)
+#EXTINF:-1,Radio 1 (AAC 128 kbps)
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
-#EXTINF:-1 tvg-name="Radio 1 Rock" group-title="Rock",Radio 1 Rock (AAC, 128 kbps)
+#EXTINF:-1,Radio 1 Rock (AAC 128 kbps)
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
-#EXTINF:-1 tvg-name="Radio City" group-title="Pop",Radio City (MP3, 128 kbps)
+#EXTINF:-1,Radio City (MP3 128 kbps)
 https://play.global.audio/city128
-#EXTINF:-1 tvg-name="Radio Energy" group-title="Hot AC",Radio Energy (AAC, 128 kbps)
+#EXTINF:-1,Radio Energy (AAC 128 kbps)
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
-#EXTINF:-1 tvg-name="Radio Veronika" group-title="International",Radio Veronika (AAC, 128 kbps)
+#EXTINF:-1,Radio Veronika (AAC 128 kbps)
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac
-#EXTINF:-1 tvg-name="Radio Vitosha" group-title="Pop",Radio Vitosha (MP3, 128 kbps)
+#EXTINF:-1,Radio Vitosha (MP3 128 kbps)
 https://nova-radio.neterra.tv/vitosha
-#EXTINF:-1 tvg-name="The Voice" group-title="Pop",The Voice (MP3, 128 kbps)
+#EXTINF:-1,The Voice (MP3 128 kbps)
 https://nova-radio.neterra.tv/thevoice
-#EXTINF:-1 tvg-name="Veselina" group-title="Pop-Folk",Veselina (MP3, 128 kbps)
+#EXTINF:-1,Veselina (MP3 128 kbps)
 https://nova-radio.neterra.tv/veselina
-#EXTINF:-1 tvg-name="Veselina Folk" group-title="Folklore",Veselina Folk (MP3, 128 kbps)
+#EXTINF:-1,Veselina Folk (MP3 128 kbps)
 https://nova-radio.neterra.tv/veselinafolk
