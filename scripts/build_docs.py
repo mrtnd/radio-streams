@@ -24,7 +24,6 @@ except ImportError:  # pragma: no cover - depends on environment
 
 ROOT = Path(__file__).resolve().parent.parent
 STATIONS_FILE = ROOT / "stations.yml"
-README_FILE = ROOT / "README.md"
 PLAYLIST_DIR = ROOT / "playlists"
 GENRE_DIR = PLAYLIST_DIR / "genre"
 
@@ -49,6 +48,69 @@ REQUIRED_FIELDS = (
 STATUS_MARKERS = {"working": "✅", "dead": "❌", "unknown": "❔"}
 MIN_QUALITY_KBPS = 128
 ALLOWED_LANGUAGES = {"english", "bulgarian"}
+
+README_FILES = (("en", ROOT / "README.md"), ("bg", ROOT / "README.bg.md"))
+
+COUNTRY_NAMES_BG = {
+    "Bulgaria": "България",
+    "United Kingdom": "Великобритания",
+    "United States": "САЩ",
+}
+
+GENRE_NAMES_BG = {
+    "Pop": "Поп",
+    "Top 40": "Топ 40",
+    "Classic Hits": "Класически хитове",
+    "Rock": "Рок",
+    "Hot AC": "Хот AC",
+    "Folklore": "Фолклор",
+    "Pop-Folk": "Попфолк",
+    "International": "Интернационална",
+    "Eclectic": "Еклектика",
+    "Indie": "Инди",
+    "Ambient/Chill": "Амбиент/чил",
+    "Freeform": "Свободен формат",
+    "Indie/Rock": "Инди/рок",
+    "News/Talk": "Новини/talk",
+    "Bulgarian Pop": "Българска поп",
+    "Culture/Classical": "Култура/класика",
+    "Electronic": "Електронна",
+}
+
+TRANSLATIONS = {
+    "en": {
+        "station_headers": (
+            "Station",
+            "Country",
+            "Genre",
+            "Codec",
+            "Bitrate",
+            "Status",
+            "Stream URL",
+            "Notes",
+        ),
+        "genre_headers": ("Genre", "Stations", "M3U", "PLS"),
+        "verified": "> Last verified **{date}**. All {total} streams reachable.",
+        "verified_dead": "> Last verified **{date}**. ⚠️ Reported down: {names}.",
+        "unverified": "> ⚠️ Streams have not been verified yet.",
+    },
+    "bg": {
+        "station_headers": (
+            "Станция",
+            "Държава",
+            "Жанр",
+            "Кодек",
+            "Битрейт",
+            "Статус",
+            "URL на потока",
+            "Бележки",
+        ),
+        "genre_headers": ("Жанр", "Станции", "M3U", "PLS"),
+        "verified": "> Последна проверка **{date}**. Всички потоци са достъпни ({total}).",
+        "verified_dead": "> Последна проверка **{date}**. ⚠️ Недостъпни: {names}.",
+        "unverified": "> ⚠️ Потоците още не са проверявани.",
+    },
+}
 
 
 def load_stations() -> list[dict]:
@@ -104,34 +166,46 @@ def escape_cell(value: object) -> str:
     return str(value).replace("|", "\\|").replace("\n", " ").strip()
 
 
-def render_station_row(station: dict) -> str:
+def localised(lang: str, value: object, names: dict[str, str]) -> str:
+    """Translate a label when a Bulgarian name exists, else keep the original."""
+    text = str(value)
+    return names.get(text, text) if lang == "bg" else text
+
+
+def render_station_row(station: dict, lang: str = "en") -> str:
     homepage = station.get("homepage")
     name = escape_cell(station["name"])
     if station.get("featured"):
         name = f"⭐ {name}"
     station_cell = f"[{name}]({homepage})" if homepage else name
-    notes = escape_cell(station["notes"]) if station.get("notes") else "—"
+    notes = ""
+    if station.get("notes"):
+        notes = str(station["notes"])
+        if lang == "bg":
+            notes = str(station.get("notes_bg") or station["notes"])
+    notes = escape_cell(notes) if notes else "—"
     status = STATUS_MARKERS[station["status"]]
+    country = localised(lang, station["country"], COUNTRY_NAMES_BG)
+    genre = localised(lang, station["genre"], GENRE_NAMES_BG)
     return (
-        f"| {station_cell} | {escape_cell(station['country'])} "
-        f"| {escape_cell(station['genre'])} "
+        f"| {station_cell} | {escape_cell(country)} "
+        f"| {escape_cell(genre)} "
         f"| {escape_cell(station['codec'])} | {station['bitrate_kbps']} kbps "
         f"| {status} | `{station['url']}` | {notes} |"
     )
 
 
-def render_verification_line(stations: list[dict]) -> str:
+def render_verification_line(stations: list[dict], lang: str = "en") -> str:
     """Summarise health and the most recent verification date."""
+    strings = TRANSLATIONS[lang]
     checked = sorted(str(s["last_checked"]) for s in stations if s.get("last_checked"))
     if not checked:
-        return "> ⚠️ Streams have not been verified yet."
+        return strings["unverified"]
 
     dead = [s["name"] for s in stations if s["status"] == "dead"]
-    total = len(stations)
     if dead:
-        names = ", ".join(dead)
-        return f"> Last verified **{checked[-1]}**. ⚠️ Reported down: {names}."
-    return f"> Last verified **{checked[-1]}**. All {total} streams reachable."
+        return strings["verified_dead"].format(date=checked[-1], names=", ".join(dead))
+    return strings["verified"].format(date=checked[-1], total=len(stations))
 
 
 def station_sort_key(station: dict) -> tuple:
@@ -143,26 +217,27 @@ def station_sort_key(station: dict) -> tuple:
     )
 
 
-def render_stations_section(stations: list[dict]) -> str:
+def render_stations_section(stations: list[dict], lang: str = "en") -> str:
     ordered = sorted(stations, key=station_sort_key)
+    headers = TRANSLATIONS[lang]["station_headers"]
     lines = [
-        render_verification_line(stations),
+        render_verification_line(stations, lang),
         "",
-        "| Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| " + " | ".join(headers) + " |",
+        "| " + " | ".join("---" for _ in headers) + " |",
     ]
-    lines.extend(render_station_row(station) for station in ordered)
+    lines.extend(render_station_row(station, lang) for station in ordered)
     return "\n".join(lines) + "\n"
 
 
 def replace_generated_section(
-    text: str, begin: str, end: str, section: str
+    text: str, begin: str, end: str, section: str, source: str
 ) -> str:
     """Swap the content between a pair of generated-section markers."""
     start = text.find(begin)
     finish = text.find(end)
     if start == -1 or finish == -1 or finish < start:
-        fail(f"{README_FILE.name} is missing the marker {begin}")
+        fail(f"{source} is missing the marker {begin}")
 
     return f"{text[: start + len(begin)]}\n\n{section}\n{text[finish:]}"
 
@@ -236,52 +311,69 @@ def group_by_genre(stations: list[dict]) -> dict[str, tuple[str, list[dict]]]:
     return groups
 
 
-def render_genre_section(stations: list[dict]) -> str:
+def render_genre_section(stations: list[dict], lang: str = "en") -> str:
     groups = group_by_genre(stations)
+    headers = TRANSLATIONS[lang]["genre_headers"]
     lines = [
-        "| Genre | Stations | M3U | PLS |",
-        "| --- | --- | --- | --- |",
+        "| " + " | ".join(headers) + " |",
+        "| " + " | ".join("---" for _ in headers) + " |",
     ]
     for slug, (genre, members) in sorted(
         groups.items(), key=lambda item: item[1][0].casefold()
     ):
+        label = localised(lang, genre, GENRE_NAMES_BG)
         lines.append(
-            f"| {escape_cell(genre)} | {len(members)} "
+            f"| {escape_cell(label)} | {len(members)} "
             f"| [M3U](playlists/genre/{slug}.m3u) "
             f"| [PLS](playlists/genre/{slug}.pls) |"
         )
     return "\n".join(lines) + "\n"
 
 
-def collect_outputs(stations: list[dict]) -> dict[Path, str]:
-    """Return the desired content of every generated file."""
-    readme = README_FILE.read_text(encoding="utf-8")
-    readme = replace_generated_section(
-        readme,
+def render_readme(path: Path, lang: str, stations: list[dict]) -> str:
+    """Fill both generated sections of one README file."""
+    text = path.read_text(encoding="utf-8")
+    text = replace_generated_section(
+        text,
         GENRES_BEGIN_MARKER,
         GENRES_END_MARKER,
-        render_genre_section(stations),
+        render_genre_section(stations, lang),
+        path.name,
     )
-    readme = replace_generated_section(
-        readme, BEGIN_MARKER, END_MARKER, render_stations_section(stations)
+    return replace_generated_section(
+        text,
+        BEGIN_MARKER,
+        END_MARKER,
+        render_stations_section(stations, lang),
+        path.name,
     )
 
-    bulgarian = [station for station in stations if station["country"] == "Bulgaria"]
+
+def collect_outputs(stations: list[dict]) -> dict[Path, str]:
+    """Return the desired content of every generated file."""
     outputs: dict[Path, str] = {
-        README_FILE: readme,
-        PLAYLIST_DIR / "all.m3u": render_playlist(stations),
-        PLAYLIST_DIR / "high-quality.m3u": render_playlist(
-            stations, min_bitrate=MIN_QUALITY_KBPS
-        ),
-        PLAYLIST_DIR / "featured.m3u": render_playlist(stations, featured_only=True),
-        PLAYLIST_DIR / "all.pls": render_pls(stations),
-        PLAYLIST_DIR / "high-quality.pls": render_pls(
-            stations, min_bitrate=MIN_QUALITY_KBPS
-        ),
-        PLAYLIST_DIR / "featured.pls": render_pls(stations, featured_only=True),
-        PLAYLIST_DIR / "bulgarian.m3u": render_playlist(bulgarian),
-        PLAYLIST_DIR / "bulgarian.pls": render_pls(bulgarian),
+        path: render_readme(path, lang, stations) for lang, path in README_FILES
     }
+
+    bulgarian = [station for station in stations if station["country"] == "Bulgaria"]
+    outputs.update(
+        {
+            PLAYLIST_DIR / "all.m3u": render_playlist(stations),
+            PLAYLIST_DIR / "high-quality.m3u": render_playlist(
+                stations, min_bitrate=MIN_QUALITY_KBPS
+            ),
+            PLAYLIST_DIR / "featured.m3u": render_playlist(
+                stations, featured_only=True
+            ),
+            PLAYLIST_DIR / "all.pls": render_pls(stations),
+            PLAYLIST_DIR / "high-quality.pls": render_pls(
+                stations, min_bitrate=MIN_QUALITY_KBPS
+            ),
+            PLAYLIST_DIR / "featured.pls": render_pls(stations, featured_only=True),
+            PLAYLIST_DIR / "bulgarian.m3u": render_playlist(bulgarian),
+            PLAYLIST_DIR / "bulgarian.pls": render_pls(bulgarian),
+        }
+    )
     for slug, (_, members) in group_by_genre(stations).items():
         outputs[GENRE_DIR / f"{slug}.m3u"] = render_playlist(members)
         outputs[GENRE_DIR / f"{slug}.pls"] = render_pls(members)

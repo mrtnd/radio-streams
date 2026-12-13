@@ -57,6 +57,7 @@ stations:
   language: Bulgarian
   homepage: https://novaradiogroup.bg
   notes: No standalone website.
+  notes_bg: Няма собствен сайт.
   status: working
   last_checked: '2026-12-13'
 - id: radio-1
@@ -93,6 +94,7 @@ stations:
   language: Bulgarian
   homepage: https://radioenergy.bg
   notes: Formerly branded NRJ.
+  notes_bg: Предишно брандиране NRJ.
   status: working
   last_checked: '2026-12-13'
 - id: energy-90s
@@ -105,6 +107,7 @@ stations:
   language: Bulgarian
   homepage: https://radioenergy.bg
   notes: Low quality source (48 kbps AAC).
+  notes_bg: Източник с ниско качество (48 kbps AAC).
   status: working
   last_checked: '2026-12-13'
 - id: vitosha
@@ -129,6 +132,7 @@ stations:
   language: Bulgarian
   homepage: https://novaradiogroup.bg
   notes: No standalone website.
+  notes_bg: Няма собствен сайт.
   status: working
   last_checked: '2026-12-13'
 - id: veselina
@@ -165,6 +169,7 @@ stations:
   language: English
   homepage: https://radioparadise.com
   notes: Listener-supported and commercial-free; several curated mixes.
+  notes_bg: Слушателско финансиране и без реклами; няколко подбрани микса.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -178,6 +183,7 @@ stations:
   language: English
   homepage: https://kexp.org
   notes: Listener-supported Seattle station with a strong live-session archive.
+  notes_bg: Слушателска станция в Сиатъл с богат архив от живи сесии.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -191,6 +197,7 @@ stations:
   language: English
   homepage: https://www.nts.live
   notes: London-based; a second channel is available at streams.radiomast.io/nts2.
+  notes_bg: Базирана в Лондон; втори канал е достъпен на streams.radiomast.io/nts2.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -204,6 +211,7 @@ stations:
   language: English
   homepage: https://somafm.com/groovesalad/
   notes: Listener-supported; SomaFM runs many other genre channels.
+  notes_bg: Слушателско финансиране; SomaFM има много други жанрови канали.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -217,6 +225,7 @@ stations:
   language: English
   homepage: https://wfmu.org
   notes: Freeform, listener-supported station known for experimental programming.
+  notes_bg: Свободен формат, слушателска станция с експериментална програма.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -230,6 +239,7 @@ stations:
   language: English
   homepage: https://www.thecurrent.org
   notes: Minnesota Public Radio's music station.
+  notes_bg: Музикалната станция на Minnesota Public Radio.
   featured: true
   status: working
   last_checked: '2026-12-13'
@@ -243,6 +253,7 @@ stations:
   language: Bulgarian
   homepage: https://bnr.bg/horizont
   notes: National public broadcaster; HLS stream (~40 kbps).
+  notes_bg: Национален обществен излъчвател; HLS поток (~40 kbps).
   status: working
   last_checked: '2026-12-13'
 - id: bg-radio
@@ -255,6 +266,7 @@ stations:
   language: Bulgarian
   homepage: https://www.bgradio.bg
   notes: Bulgarian music; part of Radioplay Media.
+  notes_bg: Българска музика; част от Radioplay Media.
   status: working
   last_checked: '2026-12-13'
 - id: darik-radio
@@ -267,6 +279,7 @@ stations:
   language: Bulgarian
   homepage: https://darik.bg
   notes: News and talk; 320 kbps MP3.
+  notes_bg: Новини и talk; 320 kbps MP3.
   status: working
   last_checked: '2026-12-13'
 - id: bnr-hristo-botev
@@ -279,6 +292,7 @@ stations:
   language: Bulgarian
   homepage: https://bnr.bg/hristobotev
   notes: National culture channel; HLS stream (~140 kbps).
+  notes_bg: Национален културен канал; HLS поток (~140 kbps).
   status: working
   last_checked: '2026-12-13'
 - id: radio-fresh
@@ -291,6 +305,7 @@ stations:
   language: Bulgarian
   homepage: https://radiofresh.bg
   notes: CHR/hit music.
+  notes_bg: CHR/хитова музика.
   status: working
   last_checked: '2026-12-13'
 - id: n-joy
@@ -303,6 +318,7 @@ stations:
   language: Bulgarian
   homepage: https://njoy.bg
   notes: CHR/dance.
+  notes_bg: CHR/dance.
   status: working
   last_checked: '2026-12-13'
 - id: radio-fm-plus
@@ -315,6 +331,7 @@ stations:
   language: Bulgarian
   homepage: https://www.fmplus.bg
   notes: Pop hits.
+  notes_bg: Поп хитове.
   status: working
   last_checked: '2026-12-13'
 - id: radio-nova
@@ -327,6 +344,7 @@ stations:
   language: Bulgarian
   homepage: https://www.radionova.bg
   notes: Electronic and dance; part of Radioplay Media.
+  notes_bg: Електронна и dance музика; част от Radioplay Media.
   status: working
   last_checked: '2026-12-13'
 - id: nova-news
@@ -339,6 +357,7 @@ stations:
   language: Bulgarian
   homepage: https://nova.bg
   notes: News and talk.
+  notes_bg: Новини и talk.
   status: working
   last_checked: '2026-12-13'
 - id: z-rock
@@ -351,5 +370,6 @@ stations:
   language: Bulgarian
   homepage: https://zrock.bg
   notes: Rock and metal.
+  notes_bg: Рок и метъл.
   status: working
   last_checked: '2026-12-13'

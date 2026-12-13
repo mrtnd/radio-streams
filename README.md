@@ -1,5 +1,7 @@
 # Radio streams
 
+**English** | [Български](README.bg.md)
+
 Curated collection of **direct** stream URLs for English- and
 Bulgarian-language radio stations. Every entry is checked automatically each
 week, so the list stays usable instead of rotting into dead links.
@@ -180,6 +182,7 @@ until someone replaces or removes them.
 | `language` | yes | `English` or `Bulgarian`. |
 | `homepage` | no | Station website. |
 | `notes` | no | Caveats such as region limits or low bitrate. |
+| `notes_bg` | no | Bulgarian translation of `notes`, used by `README.bg.md`. |
 | `status` | yes | `working`, `dead`, or `unknown`; set by the checker. |
 | `last_checked` | yes | ISO date, set by the checker. |
 | `featured` | no | `true` marks an editor's pick (⭐ and the featured playlist). |
@@ -191,7 +194,8 @@ submitting.
 
 ```
 stations.yml             source of truth (edit this)
-README.md                generated station table + docs
+README.md                generated station table + docs (English)
+README.bg.md             generated station table + docs (Bulgarian)
 playlists/               generated M3U and PLS playlists
 playlists/genre/         per-genre M3U and PLS playlists
 scripts/build_docs.py    regenerates README table and playlists
