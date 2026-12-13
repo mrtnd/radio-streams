@@ -51,14 +51,17 @@ stays usable instead of rotting into dead links.
 
 Import these into VLC, mpv, or a mobile player to get every station at once.
 
-- [`playlists/featured.m3u`](playlists/featured.m3u) — the editor's picks.
-- [`playlists/high-quality.m3u`](playlists/high-quality.m3u) — working streams at 128 kbps and above.
-- [`playlists/all.m3u`](playlists/all.m3u) — all currently working streams.
+| Playlist | M3U | PLS |
+| --- | --- | --- |
+| Editor's picks | [`featured.m3u`](playlists/featured.m3u) | [`featured.pls`](playlists/featured.pls) |
+| 128 kbps and above | [`high-quality.m3u`](playlists/high-quality.m3u) | [`high-quality.pls`](playlists/high-quality.pls) |
+| All working streams | [`all.m3u`](playlists/all.m3u) | [`all.pls`](playlists/all.pls) |
 
-The playlists use plain `#EXTINF` lines so they render correctly in VLC, and
-titles are kept free of commas because VLC treats a comma as a separator. On
-iOS VLC, download the playlist and open it from local storage; opening a remote
-`.m3u` URL can play as one continuous stream instead of a station list.
+If a player shows garbled or truncated station names, try the `.pls` file:
+PLS stores titles in explicit `TitleN=` fields, so nothing is guessed from the
+`#EXTINF` line. On iOS, download the playlist and open it from local storage;
+opening a remote `.m3u` URL can play as one continuous stream instead of a
+station list.
 
 ## How to listen
 
@@ -152,7 +155,7 @@ submitting.
 ```
 stations.yml             source of truth (edit this)
 README.md                generated station table + docs
-playlists/               generated M3U playlists
+playlists/               generated M3U and PLS playlists
 scripts/build_docs.py    regenerates README table and playlists
 scripts/check_streams.py validates streams and updates status
 .github/workflows/       CI and weekly stream checks

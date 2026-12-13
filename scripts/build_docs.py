@@ -160,29 +160,51 @@ def replace_generated_section(readme: str, section: str) -> str:
 
 
 def playlist_title(station: dict) -> str:
-    """Return a title VLC and other players render intact.
+    """Return a title that survives every playlist parser.
 
-    VLC splits the EXTINF title on commas (artist/name convention), and a
-    comma inside the title silently truncates it. Keep titles comma-free.
+    VLC splits EXTINF titles on commas and ' - ', so keep titles to the bare
+    station name. Bitrate and codec live in the README table instead.
     """
-    title = f"{station['name']} ({station['codec']} {station['bitrate_kbps']} kbps)"
-    return title.replace(",", "·")
+    title = str(station["name"]).replace(",", "·")
+    return title.replace(" - ", " · ")
 
 
 def render_playlist(
     stations: list[dict], min_bitrate: int = 0, featured_only: bool = False
 ) -> str:
+    """Render a plain M3U playlist (maximum player compatibility)."""
     lines = ["#EXTM3U"]
+    for station in select_stations(stations, min_bitrate, featured_only):
+        lines.append(f"#EXTINF:-1,{playlist_title(station)}")
+        lines.append(station["url"])
+    return "\n".join(lines) + "\n"
+
+
+def render_pls(
+    stations: list[dict], min_bitrate: int = 0, featured_only: bool = False
+) -> str:
+    """Render a PLS playlist; titles are explicit fields, so no parsing quirks."""
+    selected = select_stations(stations, min_bitrate, featured_only)
+    lines = ["[playlist]", f"NumberOfEntries={len(selected)}"]
+    for index, station in enumerate(selected, start=1):
+        lines.append(f"File{index}={station['url']}")
+        lines.append(f"Title{index}={playlist_title(station)}")
+        lines.append(f"Length{index}=-1")
+    lines.append("Version=2")
+    return "\n".join(lines) + "\n"
+
+
+def select_stations(
+    stations: list[dict], min_bitrate: int, featured_only: bool
+) -> list[dict]:
+    selected = []
     for station in sorted(stations, key=station_sort_key):
         if station["bitrate_kbps"] < min_bitrate or station["status"] == "dead":
             continue
         if featured_only and not station.get("featured"):
             continue
-        # Plain EXTINF keeps maximum player compatibility; VLC iOS drops
-        # IPTV attributes and mishandles commas in titles.
-        lines.append(f"#EXTINF:-1,{playlist_title(station)}")
-        lines.append(station["url"])
-    return "\n".join(lines) + "\n"
+        selected.append(station)
+    return selected
 
 
 def collect_outputs(stations: list[dict]) -> dict[Path, str]:
@@ -196,6 +218,11 @@ def collect_outputs(stations: list[dict]) -> dict[Path, str]:
             stations, min_bitrate=MIN_QUALITY_KBPS
         ),
         PLAYLIST_DIR / "featured.m3u": render_playlist(stations, featured_only=True),
+        PLAYLIST_DIR / "all.pls": render_pls(stations),
+        PLAYLIST_DIR / "high-quality.pls": render_pls(
+            stations, min_bitrate=MIN_QUALITY_KBPS
+        ),
+        PLAYLIST_DIR / "featured.pls": render_pls(stations, featured_only=True),
     }
 
 

@@ -1,21 +1,21 @@
 #EXTM3U
-#EXTINF:-1,FIP (AAC 192 kbps)
+#EXTINF:-1,FIP
 https://icecast.radiofrance.fr/fip-hifi.aac
-#EXTINF:-1,FluxFM (MP3 128 kbps)
+#EXTINF:-1,FluxFM
 https://streams.fluxfm.de/FluxFM/mp3-128/stream.mp3
-#EXTINF:-1,Venice Classic Radio (MP3 128 kbps)
+#EXTINF:-1,Venice Classic Radio
 https://uk2.streamingpulse.com/ssl/vcr1
-#EXTINF:-1,Radio Swiss Jazz (MP3 128 kbps)
+#EXTINF:-1,Radio Swiss Jazz
 https://stream.srg-ssr.ch/m/rsj/mp3_128
-#EXTINF:-1,NTS Radio (MP3 256 kbps)
+#EXTINF:-1,NTS Radio
 https://streams.radiomast.io/nts1
-#EXTINF:-1,KEXP (MP3 128 kbps)
+#EXTINF:-1,KEXP
 https://kexp-mp3-128.streamguys1.com/kexp128.mp3
-#EXTINF:-1,Radio Paradise (AAC 320 kbps)
+#EXTINF:-1,Radio Paradise
 https://stream.radioparadise.com/aac-320
-#EXTINF:-1,SomaFM Groove Salad (MP3 128 kbps)
+#EXTINF:-1,SomaFM Groove Salad
 https://ice2.somafm.com/groovesalad-128-mp3
-#EXTINF:-1,The Current (MP3 128 kbps)
+#EXTINF:-1,The Current
 https://current.stream.publicradio.org/current.mp3
-#EXTINF:-1,WFMU (MP3 128 kbps)
+#EXTINF:-1,WFMU
 https://stream0.wfmu.org/freeform-128k
