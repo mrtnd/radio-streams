@@ -1,13 +1,13 @@
 #EXTM3U
 #EXTINF:-1,NTS Radio
-https://streams.radiomast.io/nts1
+https://streams.radiomast.io/nts1?radio-streams=2
 #EXTINF:-1,KEXP
-https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+https://kexp-mp3-128.streamguys1.com/kexp128.mp3?radio-streams=2
 #EXTINF:-1,Radio Paradise
-https://stream.radioparadise.com/aac-320
+https://stream.radioparadise.com/aac-320?radio-streams=2
 #EXTINF:-1,SomaFM Groove Salad
-https://ice2.somafm.com/groovesalad-128-mp3
+https://ice2.somafm.com/groovesalad-128-mp3?radio-streams=2
 #EXTINF:-1,The Current
-https://current.stream.publicradio.org/current.mp3
+https://current.stream.publicradio.org/current.mp3?radio-streams=2
 #EXTINF:-1,WFMU
-https://stream0.wfmu.org/freeform-128k
+https://stream0.wfmu.org/freeform-128k?radio-streams=2

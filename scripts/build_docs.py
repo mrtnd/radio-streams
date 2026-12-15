@@ -49,6 +49,14 @@ STATUS_MARKERS = {"working": "✅", "dead": "❌", "unknown": "❔"}
 MIN_QUALITY_KBPS = 128
 ALLOWED_LANGUAGES = {"english", "bulgarian"}
 
+# VLC on iOS caches playlist titles keyed by the exact stream URL. Titles parsed
+# from an older playlist format therefore survive re-imports (even in another
+# format such as PLS, which reuses the same URLs). Appending this query makes
+# every playlist entry a distinct URL, so titles are parsed fresh. All stream
+# servers in stations.yml were verified to ignore the extra query parameter;
+# bump the version whenever playlist titles change in a breaking way.
+PLAYLIST_URL_QUERY = "radio-streams=2"
+
 README_FILES = (("en", ROOT / "README.md"), ("bg", ROOT / "README.bg.md"))
 
 COUNTRY_NAMES_BG = {
@@ -252,6 +260,13 @@ def playlist_title(station: dict) -> str:
     return title.replace(" - ", " · ")
 
 
+def playlist_url(station: dict) -> str:
+    """Return the stream URL as written into playlists (see PLAYLIST_URL_QUERY)."""
+    url = str(station["url"])
+    separator = "&" if "?" in url else "?"
+    return f"{url}{separator}{PLAYLIST_URL_QUERY}"
+
+
 def render_playlist(
     stations: list[dict], min_bitrate: int = 0, featured_only: bool = False
 ) -> str:
@@ -259,7 +274,7 @@ def render_playlist(
     lines = ["#EXTM3U"]
     for station in select_stations(stations, min_bitrate, featured_only):
         lines.append(f"#EXTINF:-1,{playlist_title(station)}")
-        lines.append(station["url"])
+        lines.append(playlist_url(station))
     return "\n".join(lines) + "\n"
 
 
@@ -270,7 +285,7 @@ def render_pls(
     selected = select_stations(stations, min_bitrate, featured_only)
     lines = ["[playlist]", f"NumberOfEntries={len(selected)}"]
     for index, station in enumerate(selected, start=1):
-        lines.append(f"File{index}={station['url']}")
+        lines.append(f"File{index}={playlist_url(station)}")
         lines.append(f"Title{index}={playlist_title(station)}")
         lines.append(f"Length{index}=-1")
     lines.append("Version=2")

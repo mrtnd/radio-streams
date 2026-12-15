@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1,Avtoradio
-https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
 #EXTINF:-1,N-Joy
-https://cdn.bweb.bg/radio/njoy.mp3
+https://cdn.bweb.bg/radio/njoy.mp3?radio-streams=2
 #EXTINF:-1,Radio Fresh
-https://streamer.atlantis.bg:8443/fresh
+https://streamer.atlantis.bg:8443/fresh?radio-streams=2

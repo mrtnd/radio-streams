@@ -1,59 +1,59 @@
 #EXTM3U
 #EXTINF:-1,NTS Radio
-https://streams.radiomast.io/nts1
+https://streams.radiomast.io/nts1?radio-streams=2
 #EXTINF:-1,KEXP
-https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+https://kexp-mp3-128.streamguys1.com/kexp128.mp3?radio-streams=2
 #EXTINF:-1,Radio Paradise
-https://stream.radioparadise.com/aac-320
+https://stream.radioparadise.com/aac-320?radio-streams=2
 #EXTINF:-1,SomaFM Groove Salad
-https://ice2.somafm.com/groovesalad-128-mp3
+https://ice2.somafm.com/groovesalad-128-mp3?radio-streams=2
 #EXTINF:-1,The Current
-https://current.stream.publicradio.org/current.mp3
+https://current.stream.publicradio.org/current.mp3?radio-streams=2
 #EXTINF:-1,WFMU
-https://stream0.wfmu.org/freeform-128k
+https://stream0.wfmu.org/freeform-128k?radio-streams=2
 #EXTINF:-1,Avtoradio
-https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
 #EXTINF:-1,BG Radio
-https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac?radio-streams=2
 #EXTINF:-1,BNR Horizont
-https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
+https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8?radio-streams=2
 #EXTINF:-1,BNR Hristo Botev
-https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8?radio-streams=2
 #EXTINF:-1,Darik Radio
-https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+https://a12.asurahosting.com/listen/darik_radio/radio.mp3?radio-streams=2
 #EXTINF:-1,Energy 90s
-https://play.global.audio/energy-90s.aac
+https://play.global.audio/energy-90s.aac?radio-streams=2
 #EXTINF:-1,Magic FM
-https://nova-radio.neterra.tv/magicfm
+https://nova-radio.neterra.tv/magicfm?radio-streams=2
 #EXTINF:-1,Magic Party
-https://nova-radio.neterra.tv/magicparty
+https://nova-radio.neterra.tv/magicparty?radio-streams=2
 #EXTINF:-1,N-Joy
-https://cdn.bweb.bg/radio/njoy.mp3
+https://cdn.bweb.bg/radio/njoy.mp3?radio-streams=2
 #EXTINF:-1,Nova News
-https://play.global.audio/novanewshi.aac
+https://play.global.audio/novanewshi.aac?radio-streams=2
 #EXTINF:-1,Radio 1
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio 1 Rock
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio City
-https://play.global.audio/city128
+https://play.global.audio/city128?radio-streams=2
 #EXTINF:-1,Radio Energy
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio FM+
-https://pulsar.atlantis.bg:8443/fmplusnew
+https://pulsar.atlantis.bg:8443/fmplusnew?radio-streams=2
 #EXTINF:-1,Radio Fresh
-https://streamer.atlantis.bg:8443/fresh
+https://streamer.atlantis.bg:8443/fresh?radio-streams=2
 #EXTINF:-1,Radio Nova
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio Veronika
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio Vitosha
-https://nova-radio.neterra.tv/vitosha
+https://nova-radio.neterra.tv/vitosha?radio-streams=2
 #EXTINF:-1,The Voice
-https://nova-radio.neterra.tv/thevoice
+https://nova-radio.neterra.tv/thevoice?radio-streams=2
 #EXTINF:-1,Veselina
-https://nova-radio.neterra.tv/veselina
+https://nova-radio.neterra.tv/veselina?radio-streams=2
 #EXTINF:-1,Veselina Folk
-https://nova-radio.neterra.tv/veselinafolk
+https://nova-radio.neterra.tv/veselinafolk?radio-streams=2
 #EXTINF:-1,Z-Rock
-https://cdn.bweb.bg/radio/z-rock.mp3
+https://cdn.bweb.bg/radio/z-rock.mp3?radio-streams=2

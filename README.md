@@ -73,6 +73,11 @@ PLS stores titles in explicit `TitleN=` fields, so nothing is guessed from the
 opening a remote `.m3u` URL can play as one continuous stream instead of a
 station list.
 
+Playlist URLs carry a harmless `?radio-streams=2` suffix. VLC on iOS caches
+titles by exact stream URL, so titles from an older playlist format can
+survive re-imports; the suffix makes each entry a fresh URL. The station
+table above lists the canonical URLs without it.
+
 ### Genre playlists
 
 <!-- BEGIN GENERATED: genre-playlists -->

@@ -1,84 +1,84 @@
 [playlist]
 NumberOfEntries=27
-File1=https://streams.radiomast.io/nts1
+File1=https://streams.radiomast.io/nts1?radio-streams=2
 Title1=NTS Radio
 Length1=-1
-File2=https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+File2=https://kexp-mp3-128.streamguys1.com/kexp128.mp3?radio-streams=2
 Title2=KEXP
 Length2=-1
-File3=https://stream.radioparadise.com/aac-320
+File3=https://stream.radioparadise.com/aac-320?radio-streams=2
 Title3=Radio Paradise
 Length3=-1
-File4=https://ice2.somafm.com/groovesalad-128-mp3
+File4=https://ice2.somafm.com/groovesalad-128-mp3?radio-streams=2
 Title4=SomaFM Groove Salad
 Length4=-1
-File5=https://current.stream.publicradio.org/current.mp3
+File5=https://current.stream.publicradio.org/current.mp3?radio-streams=2
 Title5=The Current
 Length5=-1
-File6=https://stream0.wfmu.org/freeform-128k
+File6=https://stream0.wfmu.org/freeform-128k?radio-streams=2
 Title6=WFMU
 Length6=-1
-File7=https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+File7=https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
 Title7=Avtoradio
 Length7=-1
-File8=https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac
+File8=https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac?radio-streams=2
 Title8=BG Radio
 Length8=-1
-File9=https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+File9=https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8?radio-streams=2
 Title9=BNR Hristo Botev
 Length9=-1
-File10=https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+File10=https://a12.asurahosting.com/listen/darik_radio/radio.mp3?radio-streams=2
 Title10=Darik Radio
 Length10=-1
-File11=https://nova-radio.neterra.tv/magicfm
+File11=https://nova-radio.neterra.tv/magicfm?radio-streams=2
 Title11=Magic FM
 Length11=-1
-File12=https://nova-radio.neterra.tv/magicparty
+File12=https://nova-radio.neterra.tv/magicparty?radio-streams=2
 Title12=Magic Party
 Length12=-1
-File13=https://cdn.bweb.bg/radio/njoy.mp3
+File13=https://cdn.bweb.bg/radio/njoy.mp3?radio-streams=2
 Title13=N-Joy
 Length13=-1
-File14=https://play.global.audio/novanewshi.aac
+File14=https://play.global.audio/novanewshi.aac?radio-streams=2
 Title14=Nova News
 Length14=-1
-File15=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
+File15=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac?radio-streams=2
 Title15=Radio 1
 Length15=-1
-File16=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+File16=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?radio-streams=2
 Title16=Radio 1 Rock
 Length16=-1
-File17=https://play.global.audio/city128
+File17=https://play.global.audio/city128?radio-streams=2
 Title17=Radio City
 Length17=-1
-File18=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
+File18=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac?radio-streams=2
 Title18=Radio Energy
 Length18=-1
-File19=https://pulsar.atlantis.bg:8443/fmplusnew
+File19=https://pulsar.atlantis.bg:8443/fmplusnew?radio-streams=2
 Title19=Radio FM+
 Length19=-1
-File20=https://streamer.atlantis.bg:8443/fresh
+File20=https://streamer.atlantis.bg:8443/fresh?radio-streams=2
 Title20=Radio Fresh
 Length20=-1
-File21=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac
+File21=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac?radio-streams=2
 Title21=Radio Nova
 Length21=-1
-File22=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac
+File22=https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac?radio-streams=2
 Title22=Radio Veronika
 Length22=-1
-File23=https://nova-radio.neterra.tv/vitosha
+File23=https://nova-radio.neterra.tv/vitosha?radio-streams=2
 Title23=Radio Vitosha
 Length23=-1
-File24=https://nova-radio.neterra.tv/thevoice
+File24=https://nova-radio.neterra.tv/thevoice?radio-streams=2
 Title24=The Voice
 Length24=-1
-File25=https://nova-radio.neterra.tv/veselina
+File25=https://nova-radio.neterra.tv/veselina?radio-streams=2
 Title25=Veselina
 Length25=-1
-File26=https://nova-radio.neterra.tv/veselinafolk
+File26=https://nova-radio.neterra.tv/veselinafolk?radio-streams=2
 Title26=Veselina Folk
 Length26=-1
-File27=https://cdn.bweb.bg/radio/z-rock.mp3
+File27=https://cdn.bweb.bg/radio/z-rock.mp3?radio-streams=2
 Title27=Z-Rock
 Length27=-1
 Version=2

@@ -1,5 +1,5 @@
 #EXTM3U
 #EXTINF:-1,NTS Radio
-https://streams.radiomast.io/nts1
+https://streams.radiomast.io/nts1?radio-streams=2
 #EXTINF:-1,Radio Paradise
-https://stream.radioparadise.com/aac-320
+https://stream.radioparadise.com/aac-320?radio-streams=2

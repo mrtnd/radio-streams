@@ -1,15 +1,15 @@
 #EXTM3U
 #EXTINF:-1,Energy 90s
-https://play.global.audio/energy-90s.aac
+https://play.global.audio/energy-90s.aac?radio-streams=2
 #EXTINF:-1,Magic FM
-https://nova-radio.neterra.tv/magicfm
+https://nova-radio.neterra.tv/magicfm?radio-streams=2
 #EXTINF:-1,Magic Party
-https://nova-radio.neterra.tv/magicparty
+https://nova-radio.neterra.tv/magicparty?radio-streams=2
 #EXTINF:-1,Radio City
-https://play.global.audio/city128
+https://play.global.audio/city128?radio-streams=2
 #EXTINF:-1,Radio FM+
-https://pulsar.atlantis.bg:8443/fmplusnew
+https://pulsar.atlantis.bg:8443/fmplusnew?radio-streams=2
 #EXTINF:-1,Radio Vitosha
-https://nova-radio.neterra.tv/vitosha
+https://nova-radio.neterra.tv/vitosha?radio-streams=2
 #EXTINF:-1,The Voice
-https://nova-radio.neterra.tv/thevoice
+https://nova-radio.neterra.tv/thevoice?radio-streams=2
