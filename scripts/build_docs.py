@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the README station table and M3U playlists from stations.yml.
+"""Render the README station table, stream links and M3U playlists from stations.yml.
 
 stations.yml is the single source of truth. Never edit the generated files by
 hand; edit the YAML and rerun this script.
@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STATIONS_FILE = ROOT / "stations.yml"
 PLAYLIST_DIR = ROOT / "playlists"
 GENRE_DIR = PLAYLIST_DIR / "genre"
+STREAM_LINKS_FILE = ROOT / "stream-links.md"
 
 BEGIN_MARKER = "<!-- BEGIN GENERATED: stations -->"
 END_MARKER = "<!-- END GENERATED: stations -->"
@@ -364,11 +365,54 @@ def render_readme(path: Path, lang: str, stations: list[dict]) -> str:
     )
 
 
+def render_stream_links(stations: list[dict]) -> str:
+    """Render a vertical page with one copyable code block per stream URL.
+
+    A wide Markdown table scrolls sideways on phones, which makes selecting a
+    single URL awkward. GitHub renders each fenced block with a copy button, so
+    this page needs no horizontal scrolling.
+    """
+    groups: dict[str, list[dict]] = {}
+    for station in sorted(stations, key=station_sort_key):
+        if station["status"] == "dead":
+            continue
+        groups.setdefault(str(station["country"]), []).append(station)
+
+    lines = [
+        "# Stream links",
+        "",
+        "Copy a single stream URL into VLC or another player. Each URL has its own",
+        "block with a copy button, so there is no wide table to scroll sideways.",
+        "",
+        "Generated from [`stations.yml`](stations.yml); do not edit by hand.",
+        "",
+    ]
+    for country in sorted(groups, key=str.casefold):
+        lines.append(f"## {country}")
+        lines.append("")
+        for station in groups[country]:
+            name = str(station["name"])
+            if station.get("featured"):
+                name = f"⭐ {name}"
+            details = (
+                f"{station['genre']} · {station['codec']} "
+                f"{station['bitrate_kbps']} kbps"
+            )
+            lines.append(f"**{name}** — {details}")
+            lines.append("")
+            lines.append("```")
+            lines.append(str(station["url"]))
+            lines.append("```")
+            lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def collect_outputs(stations: list[dict]) -> dict[Path, str]:
     """Return the desired content of every generated file."""
     outputs: dict[Path, str] = {
         path: render_readme(path, lang, stations) for lang, path in README_FILES
     }
+    outputs[STREAM_LINKS_FILE] = render_stream_links(stations)
 
     bulgarian = [station for station in stations if station["country"] == "Bulgaria"]
     outputs.update(

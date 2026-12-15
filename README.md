@@ -14,6 +14,9 @@ week, so the list stays usable instead of rotting into dead links.
 
 ## Stations
 
+On a phone the table scrolls sideways. [Stream links](stream-links.md) lists
+every URL vertically, each in its own copyable block.
+
 <!-- BEGIN GENERATED: stations -->
 
 > Last verified **2026-12-13**. All 29 streams reachable.
@@ -199,6 +202,7 @@ submitting.
 
 ```
 stations.yml             source of truth (edit this)
+stream-links.md          mobile-friendly list of copyable stream URLs
 README.md                generated station table + docs (English)
 README.bg.md             generated station table + docs (Bulgarian)
 playlists/               generated M3U and PLS playlists
