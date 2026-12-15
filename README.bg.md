@@ -22,7 +22,7 @@
 
 <!-- BEGIN GENERATED: stations -->
 
-> Последна проверка **2026-12-13**. Всички потоци са достъпни (29).
+> Последна проверка **2026-12-15**. Всички потоци са достъпни (36).
 
 | Станция | Държава | Жанр | Кодек | Битрейт | Статус | URL на потока | Бележки |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,19 +38,26 @@
 | [BNR Hristo Botev](https://bnr.bg/hristobotev) | България | Култура/класика | HLS | 140 kbps | ✅ | [копирай](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | Национален културен канал; HLS поток (~140 kbps). |
 | [Darik Radio](https://darik.bg) | България | Новини/talk | MP3 | 320 kbps | ✅ | [копирай](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) · `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | Новини и talk; 320 kbps MP3. |
 | [Energy 90s](https://radioenergy.bg) | България | Поп | AAC | 48 kbps | ✅ | [копирай](https://play.global.audio/energy-90s.aac) · `https://play.global.audio/energy-90s.aac` | Източник с ниско качество (48 kbps AAC). |
+| [Hit FM](https://hitfmbg.com/) | България | Топ 40 | MP3 | 192 kbps | ✅ | [копирай](https://play.hitfmbg.com/hitfm-high) · `https://play.hitfmbg.com/hitfm-high` | CHR/dance и поп хитове. |
 | [Magic FM](https://magic.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/magicfm) · `https://nova-radio.neterra.tv/magicfm` | — |
 | [Magic Party](https://novaradiogroup.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/magicparty) · `https://nova-radio.neterra.tv/magicparty` | Няма собствен сайт. |
 | [N-Joy](https://njoy.bg) | България | Топ 40 | MP3 | 128 kbps | ✅ | [копирай](https://cdn.bweb.bg/radio/njoy.mp3) · `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
+| [N-Joy Sofia](https://njoy.bg) | България | Топ 40 | MP3 | 128 kbps | ✅ | [копирай](https://cdn.btv.bg/radio/njoy.mp3) · `https://cdn.btv.bg/radio/njoy.mp3` | Поток за честотата в София. |
 | [Nova News](https://nova.bg) | България | Новини/talk | AAC | 128 kbps | ✅ | [копирай](https://play.global.audio/novanewshi.aac) · `https://play.global.audio/novanewshi.aac` | Новини и talk. |
 | [Radio 1](https://radio1.bg) | България | Класически хитове | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
 | [Radio 1 Rock](https://radio1rock.bg) | България | Рок | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
+| [Radio 999](https://radio999bg.com) | България | Топ 40 | MP3 | 320 kbps | ✅ | [копирай](https://dev.radio999bg.com:8080/live) · `https://dev.radio999bg.com:8080/live` | CHR от Ямбол; 95.5 FM. |
 | [Radio City](https://city.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://play.global.audio/city128) · `https://play.global.audio/city128` | — |
 | [Radio Energy](https://radioenergy.bg) | България | Хот AC | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Предишно брандиране NRJ. |
 | [Radio FM+](https://www.fmplus.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://pulsar.atlantis.bg:8443/fmplusnew) · `https://pulsar.atlantis.bg:8443/fmplusnew` | Поп хитове. |
+| [Radio Folk](https://radio-folk.com/) | България | Фолклор | MP3 | 320 kbps | ✅ | [копирай](https://radio.comnet.bg:12301/radio-folk.mp3) · `https://radio.comnet.bg:12301/radio-folk.mp3` | Български и балкански фолклор; 91.5 FM. |
 | [Radio Fresh](https://radiofresh.bg) | България | Топ 40 | MP3 | 128 kbps | ✅ | [копирай](https://streamer.atlantis.bg:8443/fresh) · `https://streamer.atlantis.bg:8443/fresh` | CHR/хитова музика. |
+| [Radio Maia](https://radiomaia.com/) | България | Поп | MP3 | 320 kbps | ✅ | [копирай](https://radio.rn-tv.com:8000/stream/1/) · `https://radio.rn-tv.com:8000/stream/1/` | Радио от Бургас с хитове от края на 80-те до днес. |
+| [Radio Mixx](https://radiomixx.net/) | България | Поп | MP3 | 320 kbps | ✅ | [копирай](https://radio.comnet.bg:12301/radio-mixx.mp3) · `https://radio.comnet.bg:12301/radio-mixx.mp3` | Поп музика и новини за Бургаския регион. |
 | [Radio Nova](https://www.radionova.bg) | България | Електронна | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Електронна и dance музика; част от Radioplay Media. |
 | [Radio Veronika](https://radioveronika.bg) | България | Интернационална | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
 | [Radio Vitosha](https://radiovitosha.com) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/vitosha) · `https://nova-radio.neterra.tv/vitosha` | — |
+| [Radio Zorana](https://zorana.bg/radio/) | България | Християнско | MP3 | 256 kbps | ✅ | [копирай](https://radio.jump.bg/proxy/radio12/stream) · `https://radio.jump.bg/proxy/radio12/stream` | Християнско радио в София. |
 | [The Voice](https://thevoice.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/thevoice) · `https://nova-radio.neterra.tv/thevoice` | — |
 | [Veselina](https://radioveselina.bg) | България | Попфолк | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/veselina) · `https://nova-radio.neterra.tv/veselina` | — |
 | [Veselina Folk](https://novaradiogroup.bg) | България | Фолклор | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/veselinafolk) · `https://nova-radio.neterra.tv/veselinafolk` | Няма собствен сайт. |
@@ -94,21 +101,22 @@ iOS кешира заглавията по точен URL на потока, т�
 | --- | --- | --- | --- |
 | Амбиент/чил | 1 | [M3U](playlists/genre/ambient-chill.m3u) | [PLS](playlists/genre/ambient-chill.pls) |
 | Българска поп | 1 | [M3U](playlists/genre/bulgarian-pop.m3u) | [PLS](playlists/genre/bulgarian-pop.pls) |
+| Християнско | 1 | [M3U](playlists/genre/christian.m3u) | [PLS](playlists/genre/christian.pls) |
 | Класически хитове | 1 | [M3U](playlists/genre/classic-hits.m3u) | [PLS](playlists/genre/classic-hits.pls) |
 | Култура/класика | 1 | [M3U](playlists/genre/culture-classical.m3u) | [PLS](playlists/genre/culture-classical.pls) |
 | Еклектика | 2 | [M3U](playlists/genre/eclectic.m3u) | [PLS](playlists/genre/eclectic.pls) |
 | Електронна | 1 | [M3U](playlists/genre/electronic.m3u) | [PLS](playlists/genre/electronic.pls) |
-| Фолклор | 1 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
+| Фолклор | 2 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
 | Свободен формат | 1 | [M3U](playlists/genre/freeform.m3u) | [PLS](playlists/genre/freeform.pls) |
 | Хот AC | 1 | [M3U](playlists/genre/hot-ac.m3u) | [PLS](playlists/genre/hot-ac.pls) |
 | Инди | 1 | [M3U](playlists/genre/indie.m3u) | [PLS](playlists/genre/indie.pls) |
 | Инди/рок | 1 | [M3U](playlists/genre/indie-rock.m3u) | [PLS](playlists/genre/indie-rock.pls) |
 | Интернационална | 1 | [M3U](playlists/genre/international.m3u) | [PLS](playlists/genre/international.pls) |
 | Новини/talk | 3 | [M3U](playlists/genre/news-talk.m3u) | [PLS](playlists/genre/news-talk.pls) |
-| Поп | 7 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
+| Поп | 9 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
 | Попфолк | 1 | [M3U](playlists/genre/pop-folk.m3u) | [PLS](playlists/genre/pop-folk.pls) |
 | Рок | 2 | [M3U](playlists/genre/rock.m3u) | [PLS](playlists/genre/rock.pls) |
-| Топ 40 | 3 | [M3U](playlists/genre/top-40.m3u) | [PLS](playlists/genre/top-40.pls) |
+| Топ 40 | 6 | [M3U](playlists/genre/top-40.m3u) | [PLS](playlists/genre/top-40.pls) |
 
 <!-- END GENERATED: genre-playlists -->
 

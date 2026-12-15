@@ -19,32 +19,46 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8?radio-streams=2
 #EXTINF:-1,Darik Radio
 https://a12.asurahosting.com/listen/darik_radio/radio.mp3?radio-streams=2
+#EXTINF:-1,Hit FM
+https://play.hitfmbg.com/hitfm-high?radio-streams=2
 #EXTINF:-1,Magic FM
 https://nova-radio.neterra.tv/magicfm?radio-streams=2
 #EXTINF:-1,Magic Party
 https://nova-radio.neterra.tv/magicparty?radio-streams=2
 #EXTINF:-1,N-Joy
 https://cdn.bweb.bg/radio/njoy.mp3?radio-streams=2
+#EXTINF:-1,N-Joy Sofia
+https://cdn.btv.bg/radio/njoy.mp3?radio-streams=2
 #EXTINF:-1,Nova News
 https://play.global.audio/novanewshi.aac?radio-streams=2
 #EXTINF:-1,Radio 1
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio 1 Rock
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?radio-streams=2
+#EXTINF:-1,Radio 999
+https://dev.radio999bg.com:8080/live?radio-streams=2
 #EXTINF:-1,Radio City
 https://play.global.audio/city128?radio-streams=2
 #EXTINF:-1,Radio Energy
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio FM+
 https://pulsar.atlantis.bg:8443/fmplusnew?radio-streams=2
+#EXTINF:-1,Radio Folk
+https://radio.comnet.bg:12301/radio-folk.mp3?radio-streams=2
 #EXTINF:-1,Radio Fresh
 https://streamer.atlantis.bg:8443/fresh?radio-streams=2
+#EXTINF:-1,Radio Maia
+https://radio.rn-tv.com:8000/stream/1/?radio-streams=2
+#EXTINF:-1,Radio Mixx
+https://radio.comnet.bg:12301/radio-mixx.mp3?radio-streams=2
 #EXTINF:-1,Radio Nova
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio Veronika
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac?radio-streams=2
 #EXTINF:-1,Radio Vitosha
 https://nova-radio.neterra.tv/vitosha?radio-streams=2
+#EXTINF:-1,Radio Zorana
+https://radio.jump.bg/proxy/radio12/stream?radio-streams=2
 #EXTINF:-1,The Voice
 https://nova-radio.neterra.tv/thevoice?radio-streams=2
 #EXTINF:-1,Veselina

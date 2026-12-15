@@ -43,6 +43,12 @@ https://a12.asurahosting.com/listen/darik_radio/radio.mp3
 https://play.global.audio/energy-90s.aac
 ```
 
+**Hit FM** — Top 40 · MP3 192 kbps
+
+```
+https://play.hitfmbg.com/hitfm-high
+```
+
 **Magic FM** — Pop · MP3 128 kbps
 
 ```
@@ -59,6 +65,12 @@ https://nova-radio.neterra.tv/magicparty
 
 ```
 https://cdn.bweb.bg/radio/njoy.mp3
+```
+
+**N-Joy Sofia** — Top 40 · MP3 128 kbps
+
+```
+https://cdn.btv.bg/radio/njoy.mp3
 ```
 
 **Nova News** — News/Talk · AAC 128 kbps
@@ -79,6 +91,12 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.a
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
 ```
 
+**Radio 999** — Top 40 · MP3 320 kbps
+
+```
+https://dev.radio999bg.com:8080/live
+```
+
 **Radio City** — Pop · MP3 128 kbps
 
 ```
@@ -97,10 +115,28 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAA
 https://pulsar.atlantis.bg:8443/fmplusnew
 ```
 
+**Radio Folk** — Folklore · MP3 320 kbps
+
+```
+https://radio.comnet.bg:12301/radio-folk.mp3
+```
+
 **Radio Fresh** — Top 40 · MP3 128 kbps
 
 ```
 https://streamer.atlantis.bg:8443/fresh
+```
+
+**Radio Maia** — Pop · MP3 320 kbps
+
+```
+https://radio.rn-tv.com:8000/stream/1/
+```
+
+**Radio Mixx** — Pop · MP3 320 kbps
+
+```
+https://radio.comnet.bg:12301/radio-mixx.mp3
 ```
 
 **Radio Nova** — Electronic · AAC 128 kbps
@@ -119,6 +155,12 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKA
 
 ```
 https://nova-radio.neterra.tv/vitosha
+```
+
+**Radio Zorana** — Christian · MP3 256 kbps
+
+```
+https://radio.jump.bg/proxy/radio12/stream
 ```
 
 **The Voice** — Pop · MP3 128 kbps

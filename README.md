@@ -20,7 +20,7 @@ column to copy the URL (a tap opens the stream), or use
 
 <!-- BEGIN GENERATED: stations -->
 
-> Last verified **2026-12-13**. All 29 streams reachable.
+> Last verified **2026-12-15**. All 36 streams reachable.
 
 | Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,19 +36,26 @@ column to copy the URL (a tap opens the stream), or use
 | [BNR Hristo Botev](https://bnr.bg/hristobotev) | Bulgaria | Culture/Classical | HLS | 140 kbps | ✅ | [copy](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | National culture channel; HLS stream (~140 kbps). |
 | [Darik Radio](https://darik.bg) | Bulgaria | News/Talk | MP3 | 320 kbps | ✅ | [copy](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) · `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | News and talk; 320 kbps MP3. |
 | [Energy 90s](https://radioenergy.bg) | Bulgaria | Pop | AAC | 48 kbps | ✅ | [copy](https://play.global.audio/energy-90s.aac) · `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps AAC). |
+| [Hit FM](https://hitfmbg.com/) | Bulgaria | Top 40 | MP3 | 192 kbps | ✅ | [copy](https://play.hitfmbg.com/hitfm-high) · `https://play.hitfmbg.com/hitfm-high` | CHR/dance and pop hits. |
 | [Magic FM](https://magic.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/magicfm) · `https://nova-radio.neterra.tv/magicfm` | — |
 | [Magic Party](https://novaradiogroup.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/magicparty) · `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
 | [N-Joy](https://njoy.bg) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | [copy](https://cdn.bweb.bg/radio/njoy.mp3) · `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
+| [N-Joy Sofia](https://njoy.bg) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | [copy](https://cdn.btv.bg/radio/njoy.mp3) · `https://cdn.btv.bg/radio/njoy.mp3` | Sofia frequency stream. |
 | [Nova News](https://nova.bg) | Bulgaria | News/Talk | AAC | 128 kbps | ✅ | [copy](https://play.global.audio/novanewshi.aac) · `https://play.global.audio/novanewshi.aac` | News and talk. |
 | [Radio 1](https://radio1.bg) | Bulgaria | Classic Hits | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
 | [Radio 1 Rock](https://radio1rock.bg) | Bulgaria | Rock | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
+| [Radio 999](https://radio999bg.com) | Bulgaria | Top 40 | MP3 | 320 kbps | ✅ | [copy](https://dev.radio999bg.com:8080/live) · `https://dev.radio999bg.com:8080/live` | CHR from Yambol; 95.5 FM. |
 | [Radio City](https://city.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://play.global.audio/city128) · `https://play.global.audio/city128` | — |
 | [Radio Energy](https://radioenergy.bg) | Bulgaria | Hot AC | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Formerly branded NRJ. |
 | [Radio FM+](https://www.fmplus.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://pulsar.atlantis.bg:8443/fmplusnew) · `https://pulsar.atlantis.bg:8443/fmplusnew` | Pop hits. |
+| [Radio Folk](https://radio-folk.com/) | Bulgaria | Folklore | MP3 | 320 kbps | ✅ | [copy](https://radio.comnet.bg:12301/radio-folk.mp3) · `https://radio.comnet.bg:12301/radio-folk.mp3` | Bulgarian and Balkan folk; 91.5 FM. |
 | [Radio Fresh](https://radiofresh.bg) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | [copy](https://streamer.atlantis.bg:8443/fresh) · `https://streamer.atlantis.bg:8443/fresh` | CHR/hit music. |
+| [Radio Maia](https://radiomaia.com/) | Bulgaria | Pop | MP3 | 320 kbps | ✅ | [copy](https://radio.rn-tv.com:8000/stream/1/) · `https://radio.rn-tv.com:8000/stream/1/` | Burgas station playing hits from the late 1980s to today. |
+| [Radio Mixx](https://radiomixx.net/) | Bulgaria | Pop | MP3 | 320 kbps | ✅ | [copy](https://radio.comnet.bg:12301/radio-mixx.mp3) · `https://radio.comnet.bg:12301/radio-mixx.mp3` | Pop and news for the Burgas region. |
 | [Radio Nova](https://www.radionova.bg) | Bulgaria | Electronic | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Electronic and dance; part of Radioplay Media. |
 | [Radio Veronika](https://radioveronika.bg) | Bulgaria | International | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
 | [Radio Vitosha](https://radiovitosha.com) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/vitosha) · `https://nova-radio.neterra.tv/vitosha` | — |
+| [Radio Zorana](https://zorana.bg/radio/) | Bulgaria | Christian | MP3 | 256 kbps | ✅ | [copy](https://radio.jump.bg/proxy/radio12/stream) · `https://radio.jump.bg/proxy/radio12/stream` | Christian radio in Sofia. |
 | [The Voice](https://thevoice.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/thevoice) · `https://nova-radio.neterra.tv/thevoice` | — |
 | [Veselina](https://radioveselina.bg) | Bulgaria | Pop-Folk | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/veselina) · `https://nova-radio.neterra.tv/veselina` | — |
 | [Veselina Folk](https://novaradiogroup.bg) | Bulgaria | Folklore | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/veselinafolk) · `https://nova-radio.neterra.tv/veselinafolk` | No standalone website. |
@@ -90,21 +97,22 @@ table above lists the canonical URLs without it.
 | --- | --- | --- | --- |
 | Ambient/Chill | 1 | [M3U](playlists/genre/ambient-chill.m3u) | [PLS](playlists/genre/ambient-chill.pls) |
 | Bulgarian Pop | 1 | [M3U](playlists/genre/bulgarian-pop.m3u) | [PLS](playlists/genre/bulgarian-pop.pls) |
+| Christian | 1 | [M3U](playlists/genre/christian.m3u) | [PLS](playlists/genre/christian.pls) |
 | Classic Hits | 1 | [M3U](playlists/genre/classic-hits.m3u) | [PLS](playlists/genre/classic-hits.pls) |
 | Culture/Classical | 1 | [M3U](playlists/genre/culture-classical.m3u) | [PLS](playlists/genre/culture-classical.pls) |
 | Eclectic | 2 | [M3U](playlists/genre/eclectic.m3u) | [PLS](playlists/genre/eclectic.pls) |
 | Electronic | 1 | [M3U](playlists/genre/electronic.m3u) | [PLS](playlists/genre/electronic.pls) |
-| Folklore | 1 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
+| Folklore | 2 | [M3U](playlists/genre/folklore.m3u) | [PLS](playlists/genre/folklore.pls) |
 | Freeform | 1 | [M3U](playlists/genre/freeform.m3u) | [PLS](playlists/genre/freeform.pls) |
 | Hot AC | 1 | [M3U](playlists/genre/hot-ac.m3u) | [PLS](playlists/genre/hot-ac.pls) |
 | Indie | 1 | [M3U](playlists/genre/indie.m3u) | [PLS](playlists/genre/indie.pls) |
 | Indie/Rock | 1 | [M3U](playlists/genre/indie-rock.m3u) | [PLS](playlists/genre/indie-rock.pls) |
 | International | 1 | [M3U](playlists/genre/international.m3u) | [PLS](playlists/genre/international.pls) |
 | News/Talk | 3 | [M3U](playlists/genre/news-talk.m3u) | [PLS](playlists/genre/news-talk.pls) |
-| Pop | 7 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
+| Pop | 9 | [M3U](playlists/genre/pop.m3u) | [PLS](playlists/genre/pop.pls) |
 | Pop-Folk | 1 | [M3U](playlists/genre/pop-folk.m3u) | [PLS](playlists/genre/pop-folk.pls) |
 | Rock | 2 | [M3U](playlists/genre/rock.m3u) | [PLS](playlists/genre/rock.pls) |
-| Top 40 | 3 | [M3U](playlists/genre/top-40.m3u) | [PLS](playlists/genre/top-40.pls) |
+| Top 40 | 6 | [M3U](playlists/genre/top-40.m3u) | [PLS](playlists/genre/top-40.pls) |
 
 <!-- END GENERATED: genre-playlists -->
 

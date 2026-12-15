@@ -1,7 +1,13 @@
 #EXTM3U
 #EXTINF:-1,Avtoradio
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
+#EXTINF:-1,Hit FM
+https://play.hitfmbg.com/hitfm-high?radio-streams=2
 #EXTINF:-1,N-Joy
 https://cdn.bweb.bg/radio/njoy.mp3?radio-streams=2
+#EXTINF:-1,N-Joy Sofia
+https://cdn.btv.bg/radio/njoy.mp3?radio-streams=2
+#EXTINF:-1,Radio 999
+https://dev.radio999bg.com:8080/live?radio-streams=2
 #EXTINF:-1,Radio Fresh
 https://streamer.atlantis.bg:8443/fresh?radio-streams=2

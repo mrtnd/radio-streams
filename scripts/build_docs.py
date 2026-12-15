@@ -84,6 +84,7 @@ GENRE_NAMES_BG = {
     "Bulgarian Pop": "Българска поп",
     "Culture/Classical": "Култура/класика",
     "Electronic": "Електронна",
+    "Christian": "Християнско",
 }
 
 TRANSLATIONS = {

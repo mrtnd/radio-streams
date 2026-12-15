@@ -9,6 +9,10 @@ https://nova-radio.neterra.tv/magicparty?radio-streams=2
 https://play.global.audio/city128?radio-streams=2
 #EXTINF:-1,Radio FM+
 https://pulsar.atlantis.bg:8443/fmplusnew?radio-streams=2
+#EXTINF:-1,Radio Maia
+https://radio.rn-tv.com:8000/stream/1/?radio-streams=2
+#EXTINF:-1,Radio Mixx
+https://radio.comnet.bg:12301/radio-mixx.mp3?radio-streams=2
 #EXTINF:-1,Radio Vitosha
 https://nova-radio.neterra.tv/vitosha?radio-streams=2
 #EXTINF:-1,The Voice

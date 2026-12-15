@@ -373,3 +373,94 @@ stations:
   notes_bg: Рок и метъл.
   status: working
   last_checked: '2026-12-13'
+- id: radio-maia
+  name: Radio Maia
+  url: https://radio.rn-tv.com:8000/stream/1/
+  codec: MP3
+  bitrate_kbps: 320
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radiomaia.com/
+  notes: Burgas station playing hits from the late 1980s to today.
+  notes_bg: Радио от Бургас с хитове от края на 80-те до днес.
+  status: working
+  last_checked: '2026-12-15'
+- id: radio-zorana
+  name: Radio Zorana
+  url: https://radio.jump.bg/proxy/radio12/stream
+  codec: MP3
+  bitrate_kbps: 256
+  genre: Christian
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://zorana.bg/radio/
+  notes: Christian radio in Sofia.
+  notes_bg: Християнско радио в София.
+  status: working
+  last_checked: '2026-12-15'
+- id: radio-mixx
+  name: Radio Mixx
+  url: https://radio.comnet.bg:12301/radio-mixx.mp3
+  codec: MP3
+  bitrate_kbps: 320
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radiomixx.net/
+  notes: Pop and news for the Burgas region.
+  notes_bg: Поп музика и новини за Бургаския регион.
+  status: working
+  last_checked: '2026-12-15'
+- id: radio-999
+  name: Radio 999
+  url: https://dev.radio999bg.com:8080/live
+  codec: MP3
+  bitrate_kbps: 320
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radio999bg.com
+  notes: CHR from Yambol; 95.5 FM.
+  notes_bg: CHR от Ямбол; 95.5 FM.
+  status: working
+  last_checked: '2026-12-15'
+- id: n-joy-sofia
+  name: N-Joy Sofia
+  url: https://cdn.btv.bg/radio/njoy.mp3
+  codec: MP3
+  bitrate_kbps: 128
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://njoy.bg
+  notes: Sofia frequency stream.
+  notes_bg: Поток за честотата в София.
+  status: working
+  last_checked: '2026-12-15'
+- id: radio-folk
+  name: Radio Folk
+  url: https://radio.comnet.bg:12301/radio-folk.mp3
+  codec: MP3
+  bitrate_kbps: 320
+  genre: Folklore
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radio-folk.com/
+  notes: Bulgarian and Balkan folk; 91.5 FM.
+  notes_bg: Български и балкански фолклор; 91.5 FM.
+  status: working
+  last_checked: '2026-12-15'
+- id: hit-fm
+  name: Hit FM
+  url: https://play.hitfmbg.com/hitfm-high
+  codec: MP3
+  bitrate_kbps: 192
+  genre: Top 40
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://hitfmbg.com/
+  notes: CHR/dance and pop hits.
+  notes_bg: CHR/dance и поп хитове.
+  status: working
+  last_checked: '2026-12-15'
