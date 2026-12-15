@@ -14,8 +14,8 @@ week, so the list stays usable instead of rotting into dead links.
 
 ## Stations
 
-On a phone the table scrolls sideways. Long-press **copy** in the Station
-column to copy a stream URL (a tap opens the stream), or use
+On a phone the table scrolls sideways. Long-press **copy** in the Stream URL
+column to copy the URL (a tap opens the stream), or use
 [Stream links](stream-links.md) for one-tap copy buttons.
 
 <!-- BEGIN GENERATED: stations -->
@@ -24,35 +24,35 @@ column to copy a stream URL (a tap opens the stream), or use
 
 | Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [⭐ NTS Radio](https://www.nts.live) · [copy](https://streams.radiomast.io/nts1) | United Kingdom | Eclectic | MP3 | 256 kbps | ✅ | `https://streams.radiomast.io/nts1` | London-based; a second channel is available at streams.radiomast.io/nts2. |
-| [⭐ KEXP](https://kexp.org) · [copy](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) | United States | Indie | MP3 | 128 kbps | ✅ | `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Listener-supported Seattle station with a strong live-session archive. |
-| [⭐ Radio Paradise](https://radioparadise.com) · [copy](https://stream.radioparadise.com/aac-320) | United States | Eclectic | AAC | 320 kbps | ✅ | `https://stream.radioparadise.com/aac-320` | Listener-supported and commercial-free; several curated mixes. |
-| [⭐ SomaFM Groove Salad](https://somafm.com/groovesalad/) · [copy](https://ice2.somafm.com/groovesalad-128-mp3) | United States | Ambient/Chill | MP3 | 128 kbps | ✅ | `https://ice2.somafm.com/groovesalad-128-mp3` | Listener-supported; SomaFM runs many other genre channels. |
-| [⭐ The Current](https://www.thecurrent.org) · [copy](https://current.stream.publicradio.org/current.mp3) | United States | Indie/Rock | MP3 | 128 kbps | ✅ | `https://current.stream.publicradio.org/current.mp3` | Minnesota Public Radio's music station. |
-| [⭐ WFMU](https://wfmu.org) · [copy](https://stream0.wfmu.org/freeform-128k) | United States | Freeform | MP3 | 128 kbps | ✅ | `https://stream0.wfmu.org/freeform-128k` | Freeform, listener-supported station known for experimental programming. |
-| [Avtoradio](https://avtoradio.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac) | Bulgaria | Top 40 | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
-| [BG Radio](https://www.bgradio.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac) | Bulgaria | Bulgarian Pop | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac` | Bulgarian music; part of Radioplay Media. |
-| [BNR Horizont](https://bnr.bg/horizont) · [copy](https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8) | Bulgaria | News/Talk | HLS | 40 kbps | ✅ | `https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8` | National public broadcaster; HLS stream (~40 kbps). |
-| [BNR Hristo Botev](https://bnr.bg/hristobotev) · [copy](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) | Bulgaria | Culture/Classical | HLS | 140 kbps | ✅ | `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | National culture channel; HLS stream (~140 kbps). |
-| [Darik Radio](https://darik.bg) · [copy](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) | Bulgaria | News/Talk | MP3 | 320 kbps | ✅ | `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | News and talk; 320 kbps MP3. |
-| [Energy 90s](https://radioenergy.bg) · [copy](https://play.global.audio/energy-90s.aac) | Bulgaria | Pop | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps AAC). |
-| [Magic FM](https://magic.bg) · [copy](https://nova-radio.neterra.tv/magicfm) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicfm` | — |
-| [Magic Party](https://novaradiogroup.bg) · [copy](https://nova-radio.neterra.tv/magicparty) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
-| [N-Joy](https://njoy.bg) · [copy](https://cdn.bweb.bg/radio/njoy.mp3) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
-| [Nova News](https://nova.bg) · [copy](https://play.global.audio/novanewshi.aac) | Bulgaria | News/Talk | AAC | 128 kbps | ✅ | `https://play.global.audio/novanewshi.aac` | News and talk. |
-| [Radio 1](https://radio1.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) | Bulgaria | Classic Hits | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
-| [Radio 1 Rock](https://radio1rock.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) | Bulgaria | Rock | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
-| [Radio City](https://city.bg) · [copy](https://play.global.audio/city128) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://play.global.audio/city128` | — |
-| [Radio Energy](https://radioenergy.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) | Bulgaria | Hot AC | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Formerly branded NRJ. |
-| [Radio FM+](https://www.fmplus.bg) · [copy](https://pulsar.atlantis.bg:8443/fmplusnew) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://pulsar.atlantis.bg:8443/fmplusnew` | Pop hits. |
-| [Radio Fresh](https://radiofresh.bg) · [copy](https://streamer.atlantis.bg:8443/fresh) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | `https://streamer.atlantis.bg:8443/fresh` | CHR/hit music. |
-| [Radio Nova](https://www.radionova.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) | Bulgaria | Electronic | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Electronic and dance; part of Radioplay Media. |
-| [Radio Veronika](https://radioveronika.bg) · [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) | Bulgaria | International | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
-| [Radio Vitosha](https://radiovitosha.com) · [copy](https://nova-radio.neterra.tv/vitosha) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/vitosha` | — |
-| [The Voice](https://thevoice.bg) · [copy](https://nova-radio.neterra.tv/thevoice) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/thevoice` | — |
-| [Veselina](https://radioveselina.bg) · [copy](https://nova-radio.neterra.tv/veselina) | Bulgaria | Pop-Folk | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselina` | — |
-| [Veselina Folk](https://novaradiogroup.bg) · [copy](https://nova-radio.neterra.tv/veselinafolk) | Bulgaria | Folklore | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselinafolk` | No standalone website. |
-| [Z-Rock](https://zrock.bg) · [copy](https://cdn.bweb.bg/radio/z-rock.mp3) | Bulgaria | Rock | MP3 | 128 kbps | ✅ | `https://cdn.bweb.bg/radio/z-rock.mp3` | Rock and metal. |
+| [⭐ NTS Radio](https://www.nts.live) | United Kingdom | Eclectic | MP3 | 256 kbps | ✅ | [copy](https://streams.radiomast.io/nts1) · `https://streams.radiomast.io/nts1` | London-based; a second channel is available at streams.radiomast.io/nts2. |
+| [⭐ KEXP](https://kexp.org) | United States | Indie | MP3 | 128 kbps | ✅ | [copy](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) · `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Listener-supported Seattle station with a strong live-session archive. |
+| [⭐ Radio Paradise](https://radioparadise.com) | United States | Eclectic | AAC | 320 kbps | ✅ | [copy](https://stream.radioparadise.com/aac-320) · `https://stream.radioparadise.com/aac-320` | Listener-supported and commercial-free; several curated mixes. |
+| [⭐ SomaFM Groove Salad](https://somafm.com/groovesalad/) | United States | Ambient/Chill | MP3 | 128 kbps | ✅ | [copy](https://ice2.somafm.com/groovesalad-128-mp3) · `https://ice2.somafm.com/groovesalad-128-mp3` | Listener-supported; SomaFM runs many other genre channels. |
+| [⭐ The Current](https://www.thecurrent.org) | United States | Indie/Rock | MP3 | 128 kbps | ✅ | [copy](https://current.stream.publicradio.org/current.mp3) · `https://current.stream.publicradio.org/current.mp3` | Minnesota Public Radio's music station. |
+| [⭐ WFMU](https://wfmu.org) | United States | Freeform | MP3 | 128 kbps | ✅ | [copy](https://stream0.wfmu.org/freeform-128k) · `https://stream0.wfmu.org/freeform-128k` | Freeform, listener-supported station known for experimental programming. |
+| [Avtoradio](https://avtoradio.bg) | Bulgaria | Top 40 | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
+| [BG Radio](https://www.bgradio.bg) | Bulgaria | Bulgarian Pop | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac` | Bulgarian music; part of Radioplay Media. |
+| [BNR Horizont](https://bnr.bg/horizont) | Bulgaria | News/Talk | HLS | 40 kbps | ✅ | [copy](https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8` | National public broadcaster; HLS stream (~40 kbps). |
+| [BNR Hristo Botev](https://bnr.bg/hristobotev) | Bulgaria | Culture/Classical | HLS | 140 kbps | ✅ | [copy](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | National culture channel; HLS stream (~140 kbps). |
+| [Darik Radio](https://darik.bg) | Bulgaria | News/Talk | MP3 | 320 kbps | ✅ | [copy](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) · `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | News and talk; 320 kbps MP3. |
+| [Energy 90s](https://radioenergy.bg) | Bulgaria | Pop | AAC | 48 kbps | ✅ | [copy](https://play.global.audio/energy-90s.aac) · `https://play.global.audio/energy-90s.aac` | Low quality source (48 kbps AAC). |
+| [Magic FM](https://magic.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/magicfm) · `https://nova-radio.neterra.tv/magicfm` | — |
+| [Magic Party](https://novaradiogroup.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/magicparty) · `https://nova-radio.neterra.tv/magicparty` | No standalone website. |
+| [N-Joy](https://njoy.bg) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | [copy](https://cdn.bweb.bg/radio/njoy.mp3) · `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
+| [Nova News](https://nova.bg) | Bulgaria | News/Talk | AAC | 128 kbps | ✅ | [copy](https://play.global.audio/novanewshi.aac) · `https://play.global.audio/novanewshi.aac` | News and talk. |
+| [Radio 1](https://radio1.bg) | Bulgaria | Classic Hits | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
+| [Radio 1 Rock](https://radio1rock.bg) | Bulgaria | Rock | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
+| [Radio City](https://city.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://play.global.audio/city128) · `https://play.global.audio/city128` | — |
+| [Radio Energy](https://radioenergy.bg) | Bulgaria | Hot AC | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Formerly branded NRJ. |
+| [Radio FM+](https://www.fmplus.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://pulsar.atlantis.bg:8443/fmplusnew) · `https://pulsar.atlantis.bg:8443/fmplusnew` | Pop hits. |
+| [Radio Fresh](https://radiofresh.bg) | Bulgaria | Top 40 | MP3 | 128 kbps | ✅ | [copy](https://streamer.atlantis.bg:8443/fresh) · `https://streamer.atlantis.bg:8443/fresh` | CHR/hit music. |
+| [Radio Nova](https://www.radionova.bg) | Bulgaria | Electronic | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Electronic and dance; part of Radioplay Media. |
+| [Radio Veronika](https://radioveronika.bg) | Bulgaria | International | AAC | 128 kbps | ✅ | [copy](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
+| [Radio Vitosha](https://radiovitosha.com) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/vitosha) · `https://nova-radio.neterra.tv/vitosha` | — |
+| [The Voice](https://thevoice.bg) | Bulgaria | Pop | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/thevoice) · `https://nova-radio.neterra.tv/thevoice` | — |
+| [Veselina](https://radioveselina.bg) | Bulgaria | Pop-Folk | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/veselina) · `https://nova-radio.neterra.tv/veselina` | — |
+| [Veselina Folk](https://novaradiogroup.bg) | Bulgaria | Folklore | MP3 | 128 kbps | ✅ | [copy](https://nova-radio.neterra.tv/veselinafolk) · `https://nova-radio.neterra.tv/veselinafolk` | No standalone website. |
+| [Z-Rock](https://zrock.bg) | Bulgaria | Rock | MP3 | 128 kbps | ✅ | [copy](https://cdn.bweb.bg/radio/z-rock.mp3) · `https://cdn.bweb.bg/radio/z-rock.mp3` | Rock and metal. |
 
 <!-- END GENERATED: stations -->
 

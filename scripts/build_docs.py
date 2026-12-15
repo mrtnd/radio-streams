@@ -189,11 +189,6 @@ def render_station_row(station: dict, lang: str = "en") -> str:
     if station.get("featured"):
         name = f"⭐ {name}"
     station_cell = f"[{name}]({homepage})" if homepage else name
-    # GitHub only renders copy buttons on fenced code blocks, never inside
-    # table cells. This link sits in the first column (no sideways scrolling);
-    # long-press it on mobile to copy the stream URL.
-    copy_label = TRANSLATIONS[lang]["copy"]
-    station_cell = f"{station_cell} · [{copy_label}]({station['url']})"
     notes = ""
     if station.get("notes"):
         notes = str(station["notes"])
@@ -203,11 +198,16 @@ def render_station_row(station: dict, lang: str = "en") -> str:
     status = STATUS_MARKERS[station["status"]]
     country = localised(lang, station["country"], COUNTRY_NAMES_BG)
     genre = localised(lang, station["genre"], GENRE_NAMES_BG)
+    # GitHub only renders copy buttons on fenced code blocks, never inside
+    # table cells. Put a copy link before the URL instead; long-press it on
+    # mobile to copy the stream URL.
+    copy_label = TRANSLATIONS[lang]["copy"]
+    url_cell = f"[{copy_label}]({station['url']}) · `{station['url']}`"
     return (
         f"| {station_cell} | {escape_cell(country)} "
         f"| {escape_cell(genre)} "
         f"| {escape_cell(station['codec'])} | {station['bitrate_kbps']} kbps "
-        f"| {status} | `{station['url']}` | {notes} |"
+        f"| {status} | {url_cell} | {notes} |"
     )
 
 

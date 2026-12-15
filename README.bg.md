@@ -16,7 +16,7 @@
 ## Станции
 
 На телефон таблицата се плъзга настрани. Задръжте връзката **копирай** в
-колоната „Станция“, за да копирате URL на потока (докосването го отваря), или
+колоната „URL на потока“, за да копирате URL (докосването го отваря), или
 използвайте [Връзки към потоците](stream-links.md) за копиране с едно
 докосване.
 
@@ -26,35 +26,35 @@
 
 | Станция | Държава | Жанр | Кодек | Битрейт | Статус | URL на потока | Бележки |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [⭐ NTS Radio](https://www.nts.live) · [копирай](https://streams.radiomast.io/nts1) | Великобритания | Еклектика | MP3 | 256 kbps | ✅ | `https://streams.radiomast.io/nts1` | Базирана в Лондон; втори канал е достъпен на streams.radiomast.io/nts2. |
-| [⭐ KEXP](https://kexp.org) · [копирай](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) | САЩ | Инди | MP3 | 128 kbps | ✅ | `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Слушателска станция в Сиатъл с богат архив от живи сесии. |
-| [⭐ Radio Paradise](https://radioparadise.com) · [копирай](https://stream.radioparadise.com/aac-320) | САЩ | Еклектика | AAC | 320 kbps | ✅ | `https://stream.radioparadise.com/aac-320` | Слушателско финансиране и без реклами; няколко подбрани микса. |
-| [⭐ SomaFM Groove Salad](https://somafm.com/groovesalad/) · [копирай](https://ice2.somafm.com/groovesalad-128-mp3) | САЩ | Амбиент/чил | MP3 | 128 kbps | ✅ | `https://ice2.somafm.com/groovesalad-128-mp3` | Слушателско финансиране; SomaFM има много други жанрови канали. |
-| [⭐ The Current](https://www.thecurrent.org) · [копирай](https://current.stream.publicradio.org/current.mp3) | САЩ | Инди/рок | MP3 | 128 kbps | ✅ | `https://current.stream.publicradio.org/current.mp3` | Музикалната станция на Minnesota Public Radio. |
-| [⭐ WFMU](https://wfmu.org) · [копирай](https://stream0.wfmu.org/freeform-128k) | САЩ | Свободен формат | MP3 | 128 kbps | ✅ | `https://stream0.wfmu.org/freeform-128k` | Свободен формат, слушателска станция с експериментална програма. |
-| [Avtoradio](https://avtoradio.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac) | България | Топ 40 | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
-| [BG Radio](https://www.bgradio.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac) | България | Българска поп | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac` | Българска музика; част от Radioplay Media. |
-| [BNR Horizont](https://bnr.bg/horizont) · [копирай](https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8) | България | Новини/talk | HLS | 40 kbps | ✅ | `https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8` | Национален обществен излъчвател; HLS поток (~40 kbps). |
-| [BNR Hristo Botev](https://bnr.bg/hristobotev) · [копирай](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) | България | Култура/класика | HLS | 140 kbps | ✅ | `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | Национален културен канал; HLS поток (~140 kbps). |
-| [Darik Radio](https://darik.bg) · [копирай](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) | България | Новини/talk | MP3 | 320 kbps | ✅ | `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | Новини и talk; 320 kbps MP3. |
-| [Energy 90s](https://radioenergy.bg) · [копирай](https://play.global.audio/energy-90s.aac) | България | Поп | AAC | 48 kbps | ✅ | `https://play.global.audio/energy-90s.aac` | Източник с ниско качество (48 kbps AAC). |
-| [Magic FM](https://magic.bg) · [копирай](https://nova-radio.neterra.tv/magicfm) | България | Поп | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicfm` | — |
-| [Magic Party](https://novaradiogroup.bg) · [копирай](https://nova-radio.neterra.tv/magicparty) | България | Поп | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/magicparty` | Няма собствен сайт. |
-| [N-Joy](https://njoy.bg) · [копирай](https://cdn.bweb.bg/radio/njoy.mp3) | България | Топ 40 | MP3 | 128 kbps | ✅ | `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
-| [Nova News](https://nova.bg) · [копирай](https://play.global.audio/novanewshi.aac) | България | Новини/talk | AAC | 128 kbps | ✅ | `https://play.global.audio/novanewshi.aac` | Новини и talk. |
-| [Radio 1](https://radio1.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) | България | Класически хитове | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
-| [Radio 1 Rock](https://radio1rock.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) | България | Рок | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
-| [Radio City](https://city.bg) · [копирай](https://play.global.audio/city128) | България | Поп | MP3 | 128 kbps | ✅ | `https://play.global.audio/city128` | — |
-| [Radio Energy](https://radioenergy.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) | България | Хот AC | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Предишно брандиране NRJ. |
-| [Radio FM+](https://www.fmplus.bg) · [копирай](https://pulsar.atlantis.bg:8443/fmplusnew) | България | Поп | MP3 | 128 kbps | ✅ | `https://pulsar.atlantis.bg:8443/fmplusnew` | Поп хитове. |
-| [Radio Fresh](https://radiofresh.bg) · [копирай](https://streamer.atlantis.bg:8443/fresh) | България | Топ 40 | MP3 | 128 kbps | ✅ | `https://streamer.atlantis.bg:8443/fresh` | CHR/хитова музика. |
-| [Radio Nova](https://www.radionova.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) | България | Електронна | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Електронна и dance музика; част от Radioplay Media. |
-| [Radio Veronika](https://radioveronika.bg) · [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) | България | Интернационална | AAC | 128 kbps | ✅ | `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
-| [Radio Vitosha](https://radiovitosha.com) · [копирай](https://nova-radio.neterra.tv/vitosha) | България | Поп | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/vitosha` | — |
-| [The Voice](https://thevoice.bg) · [копирай](https://nova-radio.neterra.tv/thevoice) | България | Поп | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/thevoice` | — |
-| [Veselina](https://radioveselina.bg) · [копирай](https://nova-radio.neterra.tv/veselina) | България | Попфолк | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselina` | — |
-| [Veselina Folk](https://novaradiogroup.bg) · [копирай](https://nova-radio.neterra.tv/veselinafolk) | България | Фолклор | MP3 | 128 kbps | ✅ | `https://nova-radio.neterra.tv/veselinafolk` | Няма собствен сайт. |
-| [Z-Rock](https://zrock.bg) · [копирай](https://cdn.bweb.bg/radio/z-rock.mp3) | България | Рок | MP3 | 128 kbps | ✅ | `https://cdn.bweb.bg/radio/z-rock.mp3` | Рок и метъл. |
+| [⭐ NTS Radio](https://www.nts.live) | Великобритания | Еклектика | MP3 | 256 kbps | ✅ | [копирай](https://streams.radiomast.io/nts1) · `https://streams.radiomast.io/nts1` | Базирана в Лондон; втори канал е достъпен на streams.radiomast.io/nts2. |
+| [⭐ KEXP](https://kexp.org) | САЩ | Инди | MP3 | 128 kbps | ✅ | [копирай](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) · `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Слушателска станция в Сиатъл с богат архив от живи сесии. |
+| [⭐ Radio Paradise](https://radioparadise.com) | САЩ | Еклектика | AAC | 320 kbps | ✅ | [копирай](https://stream.radioparadise.com/aac-320) · `https://stream.radioparadise.com/aac-320` | Слушателско финансиране и без реклами; няколко подбрани микса. |
+| [⭐ SomaFM Groove Salad](https://somafm.com/groovesalad/) | САЩ | Амбиент/чил | MP3 | 128 kbps | ✅ | [копирай](https://ice2.somafm.com/groovesalad-128-mp3) · `https://ice2.somafm.com/groovesalad-128-mp3` | Слушателско финансиране; SomaFM има много други жанрови канали. |
+| [⭐ The Current](https://www.thecurrent.org) | САЩ | Инди/рок | MP3 | 128 kbps | ✅ | [копирай](https://current.stream.publicradio.org/current.mp3) · `https://current.stream.publicradio.org/current.mp3` | Музикалната станция на Minnesota Public Radio. |
+| [⭐ WFMU](https://wfmu.org) | САЩ | Свободен формат | MP3 | 128 kbps | ✅ | [копирай](https://stream0.wfmu.org/freeform-128k) · `https://stream0.wfmu.org/freeform-128k` | Свободен формат, слушателска станция с експериментална програма. |
+| [Avtoradio](https://avtoradio.bg) | България | Топ 40 | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac` | — |
+| [BG Radio](https://www.bgradio.bg) | България | Българска поп | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac` | Българска музика; част от Radioplay Media. |
+| [BNR Horizont](https://bnr.bg/horizont) | България | Новини/talk | HLS | 40 kbps | ✅ | [копирай](https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8` | Национален обществен излъчвател; HLS поток (~40 kbps). |
+| [BNR Hristo Botev](https://bnr.bg/hristobotev) | България | Култура/класика | HLS | 140 kbps | ✅ | [копирай](https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8) · `https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8` | Национален културен канал; HLS поток (~140 kbps). |
+| [Darik Radio](https://darik.bg) | България | Новини/talk | MP3 | 320 kbps | ✅ | [копирай](https://a12.asurahosting.com/listen/darik_radio/radio.mp3) · `https://a12.asurahosting.com/listen/darik_radio/radio.mp3` | Новини и talk; 320 kbps MP3. |
+| [Energy 90s](https://radioenergy.bg) | България | Поп | AAC | 48 kbps | ✅ | [копирай](https://play.global.audio/energy-90s.aac) · `https://play.global.audio/energy-90s.aac` | Източник с ниско качество (48 kbps AAC). |
+| [Magic FM](https://magic.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/magicfm) · `https://nova-radio.neterra.tv/magicfm` | — |
+| [Magic Party](https://novaradiogroup.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/magicparty) · `https://nova-radio.neterra.tv/magicparty` | Няма собствен сайт. |
+| [N-Joy](https://njoy.bg) | България | Топ 40 | MP3 | 128 kbps | ✅ | [копирай](https://cdn.bweb.bg/radio/njoy.mp3) · `https://cdn.bweb.bg/radio/njoy.mp3` | CHR/dance. |
+| [Nova News](https://nova.bg) | България | Новини/talk | AAC | 128 kbps | ✅ | [копирай](https://play.global.audio/novanewshi.aac) · `https://play.global.audio/novanewshi.aac` | Новини и talk. |
+| [Radio 1](https://radio1.bg) | България | Класически хитове | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac` | — |
+| [Radio 1 Rock](https://radio1rock.bg) | България | Рок | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac` | — |
+| [Radio City](https://city.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://play.global.audio/city128) · `https://play.global.audio/city128` | — |
+| [Radio Energy](https://radioenergy.bg) | България | Хот AC | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac` | Предишно брандиране NRJ. |
+| [Radio FM+](https://www.fmplus.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://pulsar.atlantis.bg:8443/fmplusnew) · `https://pulsar.atlantis.bg:8443/fmplusnew` | Поп хитове. |
+| [Radio Fresh](https://radiofresh.bg) | България | Топ 40 | MP3 | 128 kbps | ✅ | [копирай](https://streamer.atlantis.bg:8443/fresh) · `https://streamer.atlantis.bg:8443/fresh` | CHR/хитова музика. |
+| [Radio Nova](https://www.radionova.bg) | България | Електронна | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac` | Електронна и dance музика; част от Radioplay Media. |
+| [Radio Veronika](https://radioveronika.bg) | България | Интернационална | AAC | 128 kbps | ✅ | [копирай](https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac) · `https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac` | — |
+| [Radio Vitosha](https://radiovitosha.com) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/vitosha) · `https://nova-radio.neterra.tv/vitosha` | — |
+| [The Voice](https://thevoice.bg) | България | Поп | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/thevoice) · `https://nova-radio.neterra.tv/thevoice` | — |
+| [Veselina](https://radioveselina.bg) | България | Попфолк | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/veselina) · `https://nova-radio.neterra.tv/veselina` | — |
+| [Veselina Folk](https://novaradiogroup.bg) | България | Фолклор | MP3 | 128 kbps | ✅ | [копирай](https://nova-radio.neterra.tv/veselinafolk) · `https://nova-radio.neterra.tv/veselinafolk` | Няма собствен сайт. |
+| [Z-Rock](https://zrock.bg) | България | Рок | MP3 | 128 kbps | ✅ | [копирай](https://cdn.bweb.bg/radio/z-rock.mp3) · `https://cdn.bweb.bg/radio/z-rock.mp3` | Рок и метъл. |
 
 <!-- END GENERATED: stations -->
 
