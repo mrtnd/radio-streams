@@ -7,10 +7,16 @@ Generated from [`stations.yml`](stations.yml); do not edit by hand.
 
 ## Bulgaria
 
-**Avtoradio** — Top 40 · AAC 128 kbps
+**⭐ Avtoradio** — Top 40 · AAC 128 kbps
 
 ```
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+```
+
+**BG Estrada** — Bulgarian Pop · AAC 128 kbps
+
+```
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_H.aac
 ```
 
 **BG Radio** — Bulgarian Pop · AAC 128 kbps
@@ -31,10 +37,22 @@ https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
 ```
 
+**City R&B** — R&B · AAC 128 kbps
+
+```
+https://play.global.audio/cityrabhi.aac
+```
+
 **Darik Radio** — News/Talk · MP3 320 kbps
 
 ```
 https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+```
+
+**Energy 00s** — Pop · AAC 128 kbps
+
+```
+https://play.global.audio/energy-00shi.aac
 ```
 
 **Energy 90s** — Pop · AAC 48 kbps
@@ -49,7 +67,13 @@ https://play.global.audio/energy-90s.aac
 https://play.hitfmbg.com/hitfm-high
 ```
 
-**Magic FM** — Pop · MP3 128 kbps
+**Koledno Radio** — Christmas · AAC 128 kbps
+
+```
+https://play.global.audio/radio1-koledahi.aac
+```
+
+**⭐ Magic FM** — Pop · MP3 128 kbps
 
 ```
 https://nova-radio.neterra.tv/magicfm
@@ -79,13 +103,13 @@ https://cdn.btv.bg/radio/njoy.mp3
 https://play.global.audio/novanewshi.aac
 ```
 
-**Radio 1** — Classic Hits · AAC 128 kbps
+**⭐ Radio 1** — Classic Hits · AAC 128 kbps
 
 ```
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac
 ```
 
-**Radio 1 Rock** — Rock · AAC 128 kbps
+**⭐ Radio 1 Rock** — Rock · AAC 128 kbps
 
 ```
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
@@ -97,13 +121,13 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAA
 https://dev.radio999bg.com:8080/live
 ```
 
-**Radio City** — Pop · MP3 128 kbps
+**⭐ Radio City** — Pop · MP3 128 kbps
 
 ```
 https://play.global.audio/city128
 ```
 
-**Radio Energy** — Hot AC · AAC 128 kbps
+**⭐ Radio Energy** — Hot AC · AAC 128 kbps
 
 ```
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac
@@ -163,7 +187,7 @@ https://nova-radio.neterra.tv/vitosha
 https://radio.jump.bg/proxy/radio12/stream
 ```
 
-**The Voice** — Pop · MP3 128 kbps
+**⭐ The Voice** — Pop · MP3 128 kbps
 
 ```
 https://nova-radio.neterra.tv/thevoice
@@ -189,7 +213,7 @@ https://cdn.bweb.bg/radio/z-rock.mp3
 
 ## United Kingdom
 
-**⭐ NTS Radio** — Eclectic · MP3 256 kbps
+**NTS Radio** — Eclectic · MP3 256 kbps
 
 ```
 https://streams.radiomast.io/nts1
@@ -197,31 +221,31 @@ https://streams.radiomast.io/nts1
 
 ## United States
 
-**⭐ KEXP** — Indie · MP3 128 kbps
+**KEXP** — Indie · MP3 128 kbps
 
 ```
 https://kexp-mp3-128.streamguys1.com/kexp128.mp3
 ```
 
-**⭐ Radio Paradise** — Eclectic · AAC 320 kbps
+**Radio Paradise** — Eclectic · AAC 320 kbps
 
 ```
 https://stream.radioparadise.com/aac-320
 ```
 
-**⭐ SomaFM Groove Salad** — Ambient/Chill · MP3 128 kbps
+**SomaFM Groove Salad** — Ambient/Chill · MP3 128 kbps
 
 ```
 https://ice2.somafm.com/groovesalad-128-mp3
 ```
 
-**⭐ The Current** — Indie/Rock · MP3 128 kbps
+**The Current** — Indie/Rock · MP3 128 kbps
 
 ```
 https://current.stream.publicradio.org/current.mp3
 ```
 
-**⭐ WFMU** — Freeform · MP3 128 kbps
+**WFMU** — Freeform · MP3 128 kbps
 
 ```
 https://stream0.wfmu.org/freeform-128k

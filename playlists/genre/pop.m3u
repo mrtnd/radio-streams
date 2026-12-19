@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,Energy 00s
+https://play.global.audio/energy-00shi.aac?radio-streams=2
 #EXTINF:-1,Energy 90s
 https://play.global.audio/energy-90s.aac?radio-streams=2
 #EXTINF:-1,Magic FM

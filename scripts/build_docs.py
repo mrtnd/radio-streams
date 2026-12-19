@@ -85,6 +85,8 @@ GENRE_NAMES_BG = {
     "Culture/Classical": "Култура/класика",
     "Electronic": "Електронна",
     "Christian": "Християнско",
+    "Christmas": "Коледно",
+    "R&B": "Ритъм енд блус",
 }
 
 TRANSLATIONS = {
@@ -100,6 +102,8 @@ TRANSLATIONS = {
             "Notes",
         ),
         "genre_headers": ("Genre", "Stations", "M3U", "PLS"),
+        "group_bulgarian": "Bulgarian stations",
+        "group_international": "International stations",
         "verified": "> Last verified **{date}**. All {total} streams reachable.",
         "verified_dead": "> Last verified **{date}**. ⚠️ Reported down: {names}.",
         "unverified": "> ⚠️ Streams have not been verified yet.",
@@ -117,6 +121,8 @@ TRANSLATIONS = {
             "Бележки",
         ),
         "genre_headers": ("Жанр", "Станции", "M3U", "PLS"),
+        "group_bulgarian": "Български станции",
+        "group_international": "Международни станции",
         "verified": "> Последна проверка **{date}**. Всички потоци са достъпни ({total}).",
         "verified_dead": "> Последна проверка **{date}**. ⚠️ Недостъпни: {names}.",
         "unverified": "> ⚠️ Потоците още не са проверявани.",
@@ -226,24 +232,31 @@ def render_verification_line(stations: list[dict], lang: str = "en") -> str:
 
 
 def station_sort_key(station: dict) -> tuple:
-    """Featured picks first, then grouped by country, then station name."""
-    return (
-        not station.get("featured", False),
-        str(station["country"]).casefold(),
-        str(station["name"]).casefold(),
-    )
+    """Sort stations alphabetically by name."""
+    return (str(station["name"]).casefold(),)
 
 
 def render_stations_section(stations: list[dict], lang: str = "en") -> str:
-    ordered = sorted(stations, key=station_sort_key)
-    headers = TRANSLATIONS[lang]["station_headers"]
-    lines = [
-        render_verification_line(stations, lang),
-        "",
-        "| " + " | ".join(headers) + " |",
-        "| " + " | ".join("---" for _ in headers) + " |",
-    ]
-    lines.extend(render_station_row(station, lang) for station in ordered)
+    strings = TRANSLATIONS[lang]
+    headers = strings["station_headers"]
+    bulgarian = [s for s in stations if s["country"] == "Bulgaria"]
+    international = [s for s in stations if s["country"] != "Bulgaria"]
+    lines = [render_verification_line(stations, lang)]
+
+    for label, group in (
+        (strings["group_bulgarian"], bulgarian),
+        (strings["group_international"], international),
+    ):
+        if not group:
+            continue
+        lines.extend(["", f"### {label}", ""])
+        lines.append("| " + " | ".join(headers) + " |")
+        lines.append("| " + " | ".join("---" for _ in headers) + " |")
+        lines.extend(
+            render_station_row(station, lang)
+            for station in sorted(group, key=station_sort_key)
+        )
+
     return "\n".join(lines) + "\n"
 
 

@@ -1,18 +1,26 @@
 #EXTM3U
 #EXTINF:-1,Avtoradio
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
+#EXTINF:-1,BG Estrada
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_H.aac?radio-streams=2
 #EXTINF:-1,BG Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac?radio-streams=2
 #EXTINF:-1,BNR Horizont
 https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8?radio-streams=2
 #EXTINF:-1,BNR Hristo Botev
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8?radio-streams=2
+#EXTINF:-1,City R&B
+https://play.global.audio/cityrabhi.aac?radio-streams=2
 #EXTINF:-1,Darik Radio
 https://a12.asurahosting.com/listen/darik_radio/radio.mp3?radio-streams=2
+#EXTINF:-1,Energy 00s
+https://play.global.audio/energy-00shi.aac?radio-streams=2
 #EXTINF:-1,Energy 90s
 https://play.global.audio/energy-90s.aac?radio-streams=2
 #EXTINF:-1,Hit FM
 https://play.hitfmbg.com/hitfm-high?radio-streams=2
+#EXTINF:-1,Koledno Radio
+https://play.global.audio/radio1-koledahi.aac?radio-streams=2
 #EXTINF:-1,Magic FM
 https://nova-radio.neterra.tv/magicfm?radio-streams=2
 #EXTINF:-1,Magic Party

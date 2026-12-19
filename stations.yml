@@ -9,8 +9,22 @@ stations:
   language: Bulgarian
   homepage: https://city.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
+- id: city-rnb
+  name: City R&B
+  url: https://play.global.audio/cityrabhi.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: R&B
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://city.bg
+  notes: Hip-hop and R&B channel from Radio City.
+  notes_bg: Хип-хоп и R&B канал на Radio City.
+  status: working
+  last_checked: '2026-12-19'
 - id: the-voice
   name: The Voice
   url: https://nova-radio.neterra.tv/thevoice
@@ -21,6 +35,7 @@ stations:
   language: Bulgarian
   homepage: https://thevoice.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: avtoradio
@@ -33,6 +48,7 @@ stations:
   language: Bulgarian
   homepage: https://avtoradio.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: magic-fm
@@ -45,6 +61,7 @@ stations:
   language: Bulgarian
   homepage: https://magic.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: magic-party
@@ -70,6 +87,7 @@ stations:
   language: Bulgarian
   homepage: https://radio1.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: radio-1-rock
@@ -82,6 +100,7 @@ stations:
   language: Bulgarian
   homepage: https://radio1rock.bg
   notes: ''
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: radio-energy
@@ -95,6 +114,7 @@ stations:
   homepage: https://radioenergy.bg
   notes: Formerly branded NRJ.
   notes_bg: Предишно брандиране NRJ.
+  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: energy-90s
@@ -110,6 +130,18 @@ stations:
   notes_bg: Източник с ниско качество (48 kbps AAC).
   status: working
   last_checked: '2026-12-13'
+- id: energy-00s
+  name: Energy 00s
+  url: https://play.global.audio/energy-00shi.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radioenergy.bg
+  notes: ''
+  status: working
+  last_checked: '2026-12-19'
 - id: vitosha
   name: Radio Vitosha
   url: https://nova-radio.neterra.tv/vitosha
@@ -159,6 +191,19 @@ stations:
   notes: ''
   status: working
   last_checked: '2026-12-13'
+- id: koledno-radio
+  name: Koledno Radio
+  url: https://play.global.audio/radio1-koledahi.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Christmas
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://radio1.bg
+  notes: Seasonal Christmas music stream from Radio 1.
+  notes_bg: Сезонен коледен поток на Радио 1.
+  status: working
+  last_checked: '2026-12-19'
 - id: radio-paradise
   name: Radio Paradise
   url: https://stream.radioparadise.com/aac-320
@@ -170,7 +215,6 @@ stations:
   homepage: https://radioparadise.com
   notes: Listener-supported and commercial-free; several curated mixes.
   notes_bg: Слушателско финансиране и без реклами; няколко подбрани микса.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: kexp
@@ -184,7 +228,6 @@ stations:
   homepage: https://kexp.org
   notes: Listener-supported Seattle station with a strong live-session archive.
   notes_bg: Слушателска станция в Сиатъл с богат архив от живи сесии.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: nts
@@ -198,7 +241,6 @@ stations:
   homepage: https://www.nts.live
   notes: London-based; a second channel is available at streams.radiomast.io/nts2.
   notes_bg: Базирана в Лондон; втори канал е достъпен на streams.radiomast.io/nts2.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: somafm-groove-salad
@@ -212,7 +254,6 @@ stations:
   homepage: https://somafm.com/groovesalad/
   notes: Listener-supported; SomaFM runs many other genre channels.
   notes_bg: Слушателско финансиране; SomaFM има много други жанрови канали.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: wfmu
@@ -226,7 +267,6 @@ stations:
   homepage: https://wfmu.org
   notes: Freeform, listener-supported station known for experimental programming.
   notes_bg: Свободен формат, слушателска станция с експериментална програма.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: the-current
@@ -240,7 +280,6 @@ stations:
   homepage: https://www.thecurrent.org
   notes: Minnesota Public Radio's music station.
   notes_bg: Музикалната станция на Minnesota Public Radio.
-  featured: true
   status: working
   last_checked: '2026-12-13'
 - id: bnr-horizont
@@ -269,6 +308,19 @@ stations:
   notes_bg: Българска музика; част от Radioplay Media.
   status: working
   last_checked: '2026-12-13'
+- id: bg-estrada
+  name: BG Estrada
+  url: https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_H.aac
+  codec: AAC
+  bitrate_kbps: 128
+  genre: Bulgarian Pop
+  country: Bulgaria
+  language: Bulgarian
+  homepage: https://www.bgradio.bg
+  notes: Bulgarian pop and estrada channel from BG Radio.
+  notes_bg: Българска поп и естрада от BG Radio.
+  status: working
+  last_checked: '2026-12-19'
 - id: darik-radio
   name: Darik Radio
   url: https://a12.asurahosting.com/listen/darik_radio/radio.mp3

@@ -1,13 +1,15 @@
 #EXTM3U
-#EXTINF:-1,NTS Radio
-https://streams.radiomast.io/nts1?radio-streams=2
-#EXTINF:-1,KEXP
-https://kexp-mp3-128.streamguys1.com/kexp128.mp3?radio-streams=2
-#EXTINF:-1,Radio Paradise
-https://stream.radioparadise.com/aac-320?radio-streams=2
-#EXTINF:-1,SomaFM Groove Salad
-https://ice2.somafm.com/groovesalad-128-mp3?radio-streams=2
-#EXTINF:-1,The Current
-https://current.stream.publicradio.org/current.mp3?radio-streams=2
-#EXTINF:-1,WFMU
-https://stream0.wfmu.org/freeform-128k?radio-streams=2
+#EXTINF:-1,Avtoradio
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac?radio-streams=2
+#EXTINF:-1,Magic FM
+https://nova-radio.neterra.tv/magicfm?radio-streams=2
+#EXTINF:-1,Radio 1
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac?radio-streams=2
+#EXTINF:-1,Radio 1 Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?radio-streams=2
+#EXTINF:-1,Radio City
+https://play.global.audio/city128?radio-streams=2
+#EXTINF:-1,Radio Energy
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac?radio-streams=2
+#EXTINF:-1,The Voice
+https://nova-radio.neterra.tv/thevoice?radio-streams=2
