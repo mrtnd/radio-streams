@@ -236,7 +236,7 @@ README.bg.md             генерирани таблици + документ�
 playlists/               генерирани M3U и PLS плейлисти
 playlists/genre/         M3U и PLS плейлисти по жанр
 scripts/build_docs.py    прегенерира таблиците в README и плейлистите
-scripts/check_streams.py проверява потоците и обновява статуса
+scripts/check_streams.py проверява потоците, обновява статуса и открива нови URL адреси
 .github/workflows/       CI и седмични проверки на потоците
 ```
 

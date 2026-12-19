@@ -230,7 +230,7 @@ README.bg.md             generated station tables + docs (Bulgarian)
 playlists/               generated M3U and PLS playlists
 playlists/genre/         per-genre M3U and PLS playlists
 scripts/build_docs.py    regenerates README tables and playlists
-scripts/check_streams.py validates streams and updates status
+scripts/check_streams.py validates streams, updates status, rediscovers moved URLs
 .github/workflows/       CI and weekly stream checks
 ```
 

@@ -25,5 +25,8 @@ jobs:
       - name: Compile scripts
         run: python3 -m py_compile scripts/*.py
 
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+
       - name: Check generated docs are up to date
         run: python3 scripts/build_docs.py --check
