@@ -221,10 +221,10 @@ https://streams.radiomast.io/nts1
 
 ## United States
 
-**KEXP** — Indie · MP3 128 kbps
+**KEXP** — Indie · AAC 162 kbps
 
 ```
-https://kexp-mp3-128.streamguys1.com/kexp128.mp3
+https://kexp.streamguys1.com/kexp160.aac
 ```
 
 **Radio Paradise** — Eclectic · AAC 320 kbps

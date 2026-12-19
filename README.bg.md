@@ -67,7 +67,7 @@
 
 | Станция | Държава | Жанр | Кодек | Битрейт | Статус | URL на потока | Бележки |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [KEXP](https://kexp.org) | САЩ | Инди | MP3 | 128 kbps | ✅ | [копирай](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) · `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Слушателска станция в Сиатъл с богат архив от живи сесии. |
+| [KEXP](https://kexp.org) | САЩ | Инди | AAC | 162 kbps | ✅ | [копирай](https://kexp.streamguys1.com/kexp160.aac) · `https://kexp.streamguys1.com/kexp160.aac` | Слушателска станция в Сиатъл с богат архив от живи сесии. |
 | [NTS Radio](https://www.nts.live) | Великобритания | Еклектика | MP3 | 256 kbps | ✅ | [копирай](https://streams.radiomast.io/nts1) · `https://streams.radiomast.io/nts1` | Базирана в Лондон; втори канал е достъпен на streams.radiomast.io/nts2. |
 | [Radio Paradise](https://radioparadise.com) | САЩ | Еклектика | AAC | 320 kbps | ✅ | [копирай](https://stream.radioparadise.com/aac-320) · `https://stream.radioparadise.com/aac-320` | Слушателско финансиране и без реклами; няколко подбрани микса. |
 | [SomaFM Groove Salad](https://somafm.com/groovesalad/) | САЩ | Амбиент/чил | MP3 | 128 kbps | ✅ | [копирай](https://ice2.somafm.com/groovesalad-128-mp3) · `https://ice2.somafm.com/groovesalad-128-mp3` | Слушателско финансиране; SomaFM има много други жанрови канали. |

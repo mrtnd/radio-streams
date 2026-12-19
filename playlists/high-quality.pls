@@ -24,7 +24,7 @@ Length7=-1
 File8=https://play.hitfmbg.com/hitfm-high?radio-streams=2
 Title8=Hit FM
 Length8=-1
-File9=https://kexp-mp3-128.streamguys1.com/kexp128.mp3?radio-streams=2
+File9=https://kexp.streamguys1.com/kexp160.aac?radio-streams=2
 Title9=KEXP
 Length9=-1
 File10=https://play.global.audio/radio1-koledahi.aac?radio-streams=2

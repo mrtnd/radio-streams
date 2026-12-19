@@ -219,9 +219,9 @@ stations:
   last_checked: '2026-12-13'
 - id: kexp
   name: KEXP
-  url: https://kexp-mp3-128.streamguys1.com/kexp128.mp3
-  codec: MP3
-  bitrate_kbps: 128
+  url: https://kexp.streamguys1.com/kexp160.aac
+  codec: AAC
+  bitrate_kbps: 162
   genre: Indie
   country: United States
   language: English
@@ -229,7 +229,7 @@ stations:
   notes: Listener-supported Seattle station with a strong live-session archive.
   notes_bg: Слушателска станция в Сиатъл с богат архив от живи сесии.
   status: working
-  last_checked: '2026-12-13'
+  last_checked: '2026-12-19'
 - id: nts
   name: NTS Radio
   url: https://streams.radiomast.io/nts1

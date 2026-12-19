@@ -65,7 +65,7 @@ column to copy the URL (a tap opens the stream), or use
 
 | Station | Country | Genre | Codec | Bitrate | Status | Stream URL | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [KEXP](https://kexp.org) | United States | Indie | MP3 | 128 kbps | ✅ | [copy](https://kexp-mp3-128.streamguys1.com/kexp128.mp3) · `https://kexp-mp3-128.streamguys1.com/kexp128.mp3` | Listener-supported Seattle station with a strong live-session archive. |
+| [KEXP](https://kexp.org) | United States | Indie | AAC | 162 kbps | ✅ | [copy](https://kexp.streamguys1.com/kexp160.aac) · `https://kexp.streamguys1.com/kexp160.aac` | Listener-supported Seattle station with a strong live-session archive. |
 | [NTS Radio](https://www.nts.live) | United Kingdom | Eclectic | MP3 | 256 kbps | ✅ | [copy](https://streams.radiomast.io/nts1) · `https://streams.radiomast.io/nts1` | London-based; a second channel is available at streams.radiomast.io/nts2. |
 | [Radio Paradise](https://radioparadise.com) | United States | Eclectic | AAC | 320 kbps | ✅ | [copy](https://stream.radioparadise.com/aac-320) · `https://stream.radioparadise.com/aac-320` | Listener-supported and commercial-free; several curated mixes. |
 | [SomaFM Groove Salad](https://somafm.com/groovesalad/) | United States | Ambient/Chill | MP3 | 128 kbps | ✅ | [copy](https://ice2.somafm.com/groovesalad-128-mp3) · `https://ice2.somafm.com/groovesalad-128-mp3` | Listener-supported; SomaFM runs many other genre channels. |
